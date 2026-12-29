@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: \"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?\nThe question closes on 22 December 2026.\n\nA prediction market currently puts the chance of yes at 93%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502232.7847302,
+ "out": {
+  "text": "{\"probability\":82,\"reason\":\"Doomsday opens December 18, 2026, and would need to beat Endgame's roughly $357M domestic opening to set the record, which is plausible given the franchise's hype but not certain. The market's 93% likely reflects a global-opening definition, so I shade it down somewhat.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 470,
+  "cost": 0.0002519
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 40% | 232 | 10\n3 Nov | 40% | 200 | 8\n4 Nov | 39% | 280 | 10\n5 Nov | 39% | 428 | 13\n6 Nov | 39% | 395 | 15\n7 Nov | 39% | 589 | 8\n8 Nov | 39% | 294 | 19\n9 Nov | 64% | 22 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502433.940374,
+ "out": {
+  "text": "{\"probability\":43,\"reason\":\"The price held steady at about 39–40% across many traders, including after election day, while the jump to 64% comes from one trader with only 22 points. I don't know the results or how the comparison is measured, so I stay close to the earlier consensus with a slight allowance for new information.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 356,
+  "out_tok": 362,
+  "cost": 0.004332
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502333.7991822,
+ "out": {
+  "text": "{\"probability\":3,\"reason\":\"GTA 6 is scheduled for November 19, 2026, leaving about a month before the window closes. Modern console games are encrypted and heavily protected, so a meaningful decompilation that fast is very unlikely, though partial reverse-engineering reports are possible.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 313,
+  "cost": 0.00017
+ }
+}

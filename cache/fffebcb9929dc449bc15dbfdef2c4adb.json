@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nA prediction market currently puts the chance of yes at 78%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502523.485075,
+ "out": {
+  "text": "{\"probability\":74,\"reason\":\"The market’s 78% estimate is a strong starting point, but the short time remaining and uncertainty around prize qualification warrant a modest discount.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 113,
+  "out_tok": 125,
+  "cost": 0.000738
+ }
+}

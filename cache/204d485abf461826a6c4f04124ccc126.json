@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Josh Shapiro get 60.00% or more of the vote in 2026 Pennsylvania Governor election?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 86%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502365.2792718,
+ "out": {
+  "text": "{\"probability\":85,\"reason\":\"The election was held 3 November 2026, so results should largely be known by now. The 86% market price suggests returns show Shapiro comfortably above 60%, and I'm weighting that heavily since I don't have the actual results.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 177,
+  "out_tok": 265,
+  "cost": 0.0001502
+ }
+}

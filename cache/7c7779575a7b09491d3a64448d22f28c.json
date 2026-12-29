@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 40% | 232 | 10\n3 Nov | 40% | 200 | 8\n4 Nov | 39% | 280 | 10\n5 Nov | 39% | 428 | 13\n6 Nov | 39% | 395 | 15\n7 Nov | 39% | 589 | 8\n8 Nov | 39% | 294 | 19\n9 Nov | 39% | 297 | 19",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502368.045145,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"A 10-point overperformance versus the Republican baseline is a large gap for Collins, and the market has sat near 39% for a week. The question closed before today, so I can't confirm the outcome, and I'm leaning on the market price and base rates.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 313,
+  "out_tok": 476,
+  "cost": 0.0002693
+ }
+}

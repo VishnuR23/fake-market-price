@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 592 | 18\n3 Nov | 44% | 307 | 15\n4 Nov | 44% | 462 | 13\n5 Nov | 44% | 528 | 15\n6 Nov | 44% | 419 | 15\n7 Nov | 44% | 315 | 14\n8 Nov | 44% | 394 | 10\n9 Nov | 69% | 21 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502242.571792,
+ "out": {
+  "text": "{\"probability\":36,\"reason\":\"Coca-Cola used AI for its holiday ads in 2024 and 2025, but repeated backlash and the option of a live-action campaign or re-airing older spots make another substantially AI-generated commercial less than certain. The jump to 69% rests on one trader and 21 points, so I give it little weight, and I have no confirmed information about the 2026 ad.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 357,
+  "out_tok": 419,
+  "cost": 0.004904
+ }
+}

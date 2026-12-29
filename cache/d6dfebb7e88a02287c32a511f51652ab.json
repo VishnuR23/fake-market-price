@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Josh Shapiro get 60.00% or more of the vote in 2026 Pennsylvania Governor election?\nThe question closes on 19 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502537.835456,
+ "out": {
+  "text": "{\"probability\":15,\"reason\":\"Shapiro’s 2022 victory was substantial, but he received about 56.5%, below this threshold. The election has already occurred as of the stated date, but I do not have its results.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 125,
+  "cost": 0.000731
+ }
+}

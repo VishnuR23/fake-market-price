@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Trump have a veto overridden before leaving office?\nThe question closes on 17 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 45% | 599 | 8\n10 Nov | 45% | 523 | 14\n11 Nov | 45% | 277 | 18\n12 Nov | 45% | 517 | 20\n13 Nov | 45% | 210 | 13\n14 Nov | 45% | 531 | 9\n15 Nov | 45% | 445 | 8\n16 Nov | 20% | 7,031 | 83",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502522.305218,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"Veto overrides require two-thirds majorities in both chambers, making them uncommon, though bipartisan defense legislation could provide an opportunity. The market’s sharp drop to 20% on heavy trading suggests meaningful new information.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 218,
+  "out_tok": 125,
+  "cost": 0.000843
+ }
+}

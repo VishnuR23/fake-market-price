@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Julie Anne Genter win Wellington Bays in 2026?\nThe question closes on 24 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502510.862077,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"Genter’s 2023 electorate win gives her a credible incumbency advantage, but the Wellington Bays contest could be close.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 161,
+  "cost": 0.000901
+ }
+}

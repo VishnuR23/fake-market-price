@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will the OpenClaw GitHub repo (openclaw/openclaw) reach 400,000 stars by December 15, 2026?\nThe question closes on 15 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502421.35603,
+ "out": {
+  "text": "{\"probability\":2,\"reason\":\"From what I know, the repo passed about 350k stars in spring 2026 and growth then slowed sharply, likely leaving it under 400k in late November. Closing a gap of several thousand stars or more in three weeks would take an unusual viral surge; I have no live count to confirm the current figure.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 355,
+  "cost": 0.003872
+ }
+}

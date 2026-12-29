@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic have the best public model when they IPO?\nThe question closes on 22 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502450.988009,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"Anthropic is a strong contender, but the IPO could be years away, giving rivals time to lead. “Best” is also ambiguous across model capabilities.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 95,
+  "out_tok": 182,
+  "cost": 0.0001005
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Alibaba publish open weights for a Qwen 4 model on Hugging Face by November 25, 2026?\nThe question closes on 25 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 83% | 520 | 18\n3 Nov | 83% | 259 | 9\n4 Nov | 83% | 514 | 12\n5 Nov | 83% | 550 | 16\n6 Nov | 61% | 224 | 20\n7 Nov | 61% | 435 | 12\n8 Nov | 61% | 388 | 9\n9 Nov | 61% | 566 | 19",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502510.48848,
+ "out": {
+  "text": "{\"probability\":61,\"reason\":\"The market has stabilized at 61% after a sharp drop from 83%, suggesting meaningful uncertainty about a release within the remaining 16 days.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 231,
+  "out_tok": 71,
+  "cost": 0.000586
+ }
+}

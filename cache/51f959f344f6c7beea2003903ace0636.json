@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Chuck Schumer announce he’s not running for reelection before EOY 2027?\nThe question closes on 8 December 2026.\n\nA prediction market currently puts the chance of yes at 32%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502234.70737,
+ "out": {
+  "text": "{\"probability\":28,\"reason\":\"Schumer's term runs to 2029 and he has not signaled retirement, but mounting pressure from within his party makes an announcement by end of 2027 plausible. Senators often announce retirements about a year before the election, which would fall after this window, so I shade slightly below the 32% market price.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 167,
+  "out_tok": 346,
+  "cost": 0.00018969999999999998
+ }
+}

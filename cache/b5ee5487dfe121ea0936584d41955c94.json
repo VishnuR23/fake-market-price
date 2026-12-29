@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 23 November 2026.\nQuestion: Will the OpenClaw GitHub repo (openclaw/openclaw) reach 400,000 stars by December 15, 2026?\nThe question closes on 15 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 58% | 485 | 19\n17 Nov | 33% | 244 | 11\n18 Nov | 33% | 276 | 8\n19 Nov | 33% | 308 | 9\n20 Nov | 33% | 465 | 17\n21 Nov | 31% | 311 | 14\n22 Nov | 31% | 362 | 20\n23 Nov | 56% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502530.997988,
+ "out": {
+  "text": "{\"probability\":33,\"reason\":\"The recent 31–33% prices reflect more trading than the jump to 56%, which came from a single trader. Without the current star count or growth rate, the better-supported earlier price is a useful baseline.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 272,
+  "out_tok": 84,
+  "cost": 0.000692
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 7 December 2026.\nQuestion: Will the Philippine Senate acquit Vice President Sara Duterte in her impeachment trial?\nThe question closes on 17 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n30 Nov | 54% | 312 | 20\n1 Dec | 54% | 295 | 15\n2 Dec | 54% | 286 | 12\n3 Dec | 54% | 437 | 19\n4 Dec | 54% | 349 | 11\n5 Dec | 54% | 581 | 20\n6 Dec | 54% | 323 | 13\n7 Dec | 29% | 37 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502364.039268,
+ "out": {
+  "text": "{\"probability\": 15, \"reason\":\"A Senate acquittal would need a verdict by 17 December, which is a tight window for a Philippine impeachment trial. The recent 29% price rests on a single trader and 37 points, so I give it little weight, and my estimate is well below the earlier 54% plateau.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 360,
+  "out_tok": 441,
+  "cost": 0.0002565
+ }
+}

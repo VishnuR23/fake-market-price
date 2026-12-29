@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Isar Aerospace's Spectrum rocket reach orbit on its third flight by December 10, 2026?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502235.964992,
+ "out": {
+  "text": "{\"probability\":2,\"reason\":\"Reaching orbit requires the third Spectrum flight to launch and succeed within about three weeks. Earlier flights have failed and development timelines have slipped, so this is very unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 196,
+  "cost": 0.0001135
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Josh Shapiro get 60.00% or more of the vote in 2026 Pennsylvania Governor election?\nThe question closes on 19 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 61% | 353 | 17\n3 Nov | 61% | 454 | 12\n4 Nov | 61% | 336 | 15\n5 Nov | 61% | 245 | 10\n6 Nov | 61% | 350 | 16\n7 Nov | 61% | 336 | 8\n8 Nov | 61% | 289 | 13\n9 Nov | 86% | 22 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502368.7750459,
+ "out": {
+  "text": "{\"probability\":72,\"reason\":\"The election already happened, and the 86% price on 9 Nov reflects a single trader on 22 points, so it is thin and only weakly informative. Polls showed Shapiro leading Garrity by roughly 15-20 points, so a 60% share is plausible but not certain. I lean yes, shading the 61% pre-election price upward for the late move.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 366,
+  "out_tok": 773,
+  "cost": 0.00042310000000000004
+ }
+}

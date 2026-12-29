@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Palestinian-led parties vote to establish or join Israel's next government?\nThe question closes on 11 December 2026.\n\nA prediction market currently puts the chance of yes at 71%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502398.828695,
+ "out": {
+  "text": "{\"probability\":6,\"reason\":\"After the late-October election, coalition talks can legally run well past 11 December, so a confidence vote involving Arab parties before then is very unlikely. Leading Jewish opposition figures have also resisted relying on those parties; I lack confirmed post-election information, and the market's 71% may reflect different resolution terms.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 669,
+  "cost": 0.007016
+ }
+}

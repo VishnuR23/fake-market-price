@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Alibaba publish open weights for a Qwen 4 model on Hugging Face by November 25, 2026?\nThe question closes on 25 November 2026.\n\nA prediction market currently puts the chance of yes at 36%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502457.360158,
+ "out": {
+  "text": "{\"probability\":34,\"reason\":\"Alibaba has a strong track record of releasing Qwen model weights on Hugging Face, but a Qwen 4 release within this short window depends on an unconfirmed launch date. The market’s 36% estimate seems reasonable, with a slight discount for timing uncertainty.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 121,
+  "out_tok": 215,
+  "cost": 0.0001196
+ }
+}

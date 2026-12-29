@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Chuck Schumer announce he’s not running for reelection before EOY 2027?\nThe question closes on 8 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502253.122827,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"Schumer is expected to seek another term in 2028 and has indicated he plans to run. A change of plans is possible, but an announcement that he won’t run before the end of 2027 seems unlikely.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 102,
+  "out_tok": 299,
+  "cost": 0.00015969999999999998
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502387.284318,
+ "out": {
+  "text": "{\"probability\":81,\"reason\":\"Time has usually picked a single individual, with groups or pairs in only a minority of recent years, and last year's group choice (the Architects of AI) makes a solo pick a bit more likely. Plausible group or concept choices, such as protest movements or a pairing tied to 2026's conflicts or AI, keep it well short of certain.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 422,
+  "cost": 0.004494
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502478.505502,
+ "out": {
+  "text": "{\"probability\":18,\"reason\":\"With only three days until the deadline, a newly reported score above 7 of 68 seems unlikely. It remains possible that another model has already achieved a higher score and the result is announced in time.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 123,
+  "out_tok": 205,
+  "cost": 0.0001148
+ }
+}

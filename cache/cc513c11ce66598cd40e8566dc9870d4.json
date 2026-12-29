@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Alibaba publish open weights for a Qwen 4 model on Hugging Face by November 25, 2026?\nThe question closes on 25 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502342.412143,
+ "out": {
+  "text": "{\"probability\": 8, \"reason\": \"No known scheduled Qwen 4 open-weight release falls in this two-week window, so it would need an unannounced launch right before the deadline. Alibaba releases models often, but a specifically named Qwen 4 in that span is unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 237,
+  "cost": 0.000134
+ }
+}

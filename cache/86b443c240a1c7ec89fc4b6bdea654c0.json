@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Ulf Kristersson form a government as a result of the 2026 Elections?\nThe question closes on 30 November 2026.\n\nA prediction market currently puts the chance of yes at 25%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502529.4864798,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"The prediction market is the best available guide, and I cannot independently verify the post-election negotiations.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 115,
+  "out_tok": 91,
+  "cost": 0.00057
+ }
+}

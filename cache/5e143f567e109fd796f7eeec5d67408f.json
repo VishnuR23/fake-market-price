@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Palestinian-led parties vote to establish or join Israel's next government?\nThe question closes on 11 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 26% | 302 | 12\n3 Nov | 26% | 435 | 14\n4 Nov | 26% | 330 | 18\n5 Nov | 29% | 310 | 20\n6 Nov | 46% | 319 | 16\n7 Nov | 46% | 552 | 18\n8 Nov | 46% | 597 | 20\n9 Nov | 21% | 7,130 | 86",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502345.59426,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"Israel's Arab parties have joined a government only once (Bennett's 2021 coalition), and a right-leaning coalition is the more likely outcome. A new government would also need to form and win a confidence vote before the 11 December deadline, which is a tight timeline. The recent price jump on heavy volume suggests some news, but I lack the details to justify a higher figure.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 311,
+  "out_tok": 521,
+  "cost": 0.00029160000000000004
+ }
+}

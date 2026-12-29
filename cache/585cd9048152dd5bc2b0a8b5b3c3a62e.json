@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: AI bubble burst by June 30, 2027? [Polymarket]\nThe question closes on 17 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 18% | 345 | 20\n24 Nov | 42% | 326 | 9\n25 Nov | 52% | 403 | 19\n26 Nov | 36% | 344 | 16\n27 Nov | 36% | 441 | 17\n28 Nov | 40% | 541 | 8\n29 Nov | 36% | 295 | 15\n30 Nov | 63% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502400.901207,
+ "out": {
+  "text": "{\"probability\":14,\"reason\":\"A burst usually requires severe, multiple triggers, such as a deep crash in Nvidia and chip stocks or major AI lab failures, which is unlikely by mid-2027. The thin, volatile market here (mostly 36–52%) seems too high, though its exact resolution rule is unclear.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 307,
+  "out_tok": 618,
+  "cost": 0.006794
+ }
+}

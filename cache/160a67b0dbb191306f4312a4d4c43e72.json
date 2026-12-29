@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 40% | 320 | 19\n10 Nov | 39% | 234 | 17\n11 Nov | 45% | 351 | 17\n12 Nov | 48% | 414 | 19\n13 Nov | 44% | 200 | 16\n14 Nov | 53% | 563 | 19\n15 Nov | 53% | 503 | 13\n16 Nov | 28% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502453.5945752,
+ "out": {
+  "text": "{\"probability\":48,\"reason\":\"Past selections make a single person plausible, though TIME often chooses a group or movement. The market’s latest 28% price came from just 32 points and one trader, so I give it little weight against the earlier, better-traded prices near 40–53%.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 256,
+  "out_tok": 349,
+  "cost": 0.00020009999999999998
+ }
+}

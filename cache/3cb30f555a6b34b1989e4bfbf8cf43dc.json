@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nA prediction market currently puts the chance of yes at 28%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502353.735958,
+ "out": {
+  "text": "{\"probability\":15,\"reason\":\"The grand prize (85% on ARC-AGI under Kaggle compute limits) has never been claimed, and the window before 7 December 2026 is only about a month. The market's 28% looks high for that, so I shade well below it.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 437,
+  "cost": 0.00023480000000000002
+ }
+}

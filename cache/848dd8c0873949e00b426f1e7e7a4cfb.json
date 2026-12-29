@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.\n\nA prediction market currently puts the chance of yes at 17%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502334.0705228,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"GTA 6 is a modern console title with no PC release at launch, and full decompilation of AAA games within a month is rare. The 17% market price looks high for a strict reading of 'decompiled', though partial or script-level extraction could be argued as a yes.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 339,
+  "cost": 0.0001851
+ }
+}

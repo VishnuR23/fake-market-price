@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: \"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 43% | 303 | 14\n3 Nov | 47% | 421 | 10\n4 Nov | 50% | 418 | 13\n5 Nov | 56% | 224 | 8\n6 Nov | 62% | 335 | 15\n7 Nov | 63% | 517 | 10\n8 Nov | 61% | 353 | 16\n9 Nov | 43% | 37 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502250.757287,
+ "out": {
+  "text": "{\"probability\":20,\"reason\":\"Beating the all-time opening-weekend record would require surpassing Avengers: Endgame’s extraordinary debut, a high bar even for a major Avengers film. The latest market move came from just one trader and little volume, so I give it limited weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 261,
+  "out_tok": 340,
+  "cost": 0.0001961
+ }
+}

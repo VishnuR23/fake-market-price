@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.\n\nA prediction market currently puts the chance of yes at 39%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502541.197846,
+ "out": {
+  "text": "{\"probability\":39,\"reason\":\"The market estimate is a reasonable baseline given uncertainty about the race and the precise comparison used to measure outperformance.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 163,
+  "cost": 0.000927
+ }
+}

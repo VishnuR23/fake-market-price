@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Democrats win Maine and Alaska US Senate Election?\nThe question closes on 21 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 51% | 480 | 17\n3 Nov | 51% | 449 | 19\n4 Nov | 51% | 229 | 18\n5 Nov | 51% | 403 | 17\n6 Nov | 51% | 436 | 12\n7 Nov | 51% | 446 | 12\n8 Nov | 51% | 474 | 20\n9 Nov | 76% | 29 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502496.559551,
+ "out": {
+  "text": "{\"probability\":53,\"reason\":\"The market’s earlier 51% price had much more trading behind it than the latest 76% move, which came from one trader. I’d stay near the earlier estimate, with only a small adjustment upward.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 250,
+  "out_tok": 606,
+  "cost": 0.000328
+ }
+}

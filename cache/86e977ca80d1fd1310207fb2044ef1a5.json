@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 23 November 2026.\nQuestion: Will Ulrich Siegmund become the Prime Minister of Saxony-Anhalt by the end of the year (2026)?\nThe question closes on 11 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 75% | 474 | 16\n17 Nov | 75% | 557 | 15\n18 Nov | 75% | 569 | 13\n19 Nov | 75% | 424 | 17\n20 Nov | 64% | 454 | 15\n21 Nov | 64% | 386 | 17\n22 Nov | 64% | 350 | 15\n23 Nov | 39% | 24 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502238.394612,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"The AfD is not expected to win a Landtag majority because the other parties have ruled out cooperating with it. A plurality win in a third ballot is still possible. The recent 39% price rests on a single trader's 24 points, so I weight the earlier, better-traded prices less.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 369,
+  "out_tok": 737,
+  "cost": 0.0004054
+ }
+}

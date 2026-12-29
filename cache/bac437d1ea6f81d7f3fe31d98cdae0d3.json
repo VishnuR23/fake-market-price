@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 53% | 471 | 16\n3 Nov | 53% | 361 | 18\n4 Nov | 53% | 503 | 12\n5 Nov | 53% | 357 | 15\n6 Nov | 53% | 594 | 11\n7 Nov | 53% | 461 | 19\n8 Nov | 53% | 363 | 15\n9 Nov | 78% | 6,120 | 81",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502413.562803,
+ "out": {
+  "text": "{\"probability\":77,\"reason\":\"The sharp, heavily traded jump from a flat 53% to 78% just after the ARC Prize 2026 submission deadline suggests real news that the ARC-AGI-2 prize threshold was met, with results due before the close. I can't verify that news, and verification or eligibility rules could still block a claim, so I stay close to the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 311,
+  "out_tok": 692,
+  "cost": 0.007542
+ }
+}

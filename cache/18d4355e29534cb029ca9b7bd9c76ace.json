@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nA prediction market currently puts the chance of yes at 53%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502412.5361369,
+ "out": {
+  "text": "{\"probability\":52,\"reason\":\"I have no reliable information on late-2026 ARC Prize leaderboard results, so I rely mainly on the market's 53%. The historically large gap between Kaggle scores and the 85% threshold argues for caution, but the market may reflect recent progress I don't know about.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 669,
+  "cost": 0.007016
+ }
+}

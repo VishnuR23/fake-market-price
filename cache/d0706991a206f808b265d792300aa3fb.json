@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 32% | 491 | 9\n24 Nov | 32% | 560 | 9\n25 Nov | 31% | 352 | 15\n26 Nov | 31% | 255 | 13\n27 Nov | 31% | 326 | 17\n28 Nov | 31% | 235 | 14\n29 Nov | 31% | 363 | 15\n30 Nov | 6% | 4,441 | 87",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502518.7576451,
+ "out": {
+  "text": "{\"probability\":7,\"reason\":\"The market’s sharp drop to 6% on heavy trading suggests new information strongly favors No. I lack an independent current count of ranked Extreme Demons.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 230,
+  "out_tok": 89,
+  "cost": 0.000675
+ }
+}

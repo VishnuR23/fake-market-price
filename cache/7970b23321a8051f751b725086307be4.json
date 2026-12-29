@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Julie Anne Genter win Wellington Bays in 2026?\nThe question closes on 24 November 2026.\n\nA prediction market currently puts the chance of yes at 53%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502342.1893592,
+ "out": {
+  "text": "{\"probability\":52,\"reason\":\"I lack reliable details on the Wellington Bays contest or Genter's candidacy, so I'm mostly deferring to the market's 53% with little adjustment.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 500,
+  "cost": 0.00026619999999999997
+ }
+}

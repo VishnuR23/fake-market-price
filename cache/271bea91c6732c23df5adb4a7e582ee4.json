@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will the Philippine Senate acquit Vice President Sara Duterte in her impeachment trial?\nThe question closes on 17 December 2026.\n\nA prediction market currently puts the chance of yes at 79%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502484.797292,
+ "out": {
+  "text": "{\"probability\":78,\"reason\":\"Conviction requires a two-thirds Senate vote, so acquittal is the likelier outcome if the trial reaches a decision. The main uncertainty is whether procedural or timing issues prevent a trial or verdict before the market closes.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 265,
+  "cost": 0.0001436
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will an NVIDIA executive say \"bubble\" on NVIDIA's November 17 earnings call?\nThe question closes on 18 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502350.91537,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"Executives rarely use the word 'bubble' in prepared remarks, though analysts may raise AI-bubble concerns in Q&A. The stated date (Nov 17) may also not match NVIDIA's actual call date, which could make the question resolve no.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 441,
+  "cost": 0.0002356
+ }
+}

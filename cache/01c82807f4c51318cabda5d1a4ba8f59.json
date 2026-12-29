@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Joe Biden Speak at a Rally for a Senate or House candidate in Oct or Nov 2026?\nThe question closes on 22 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 32% | 523 | 19\n3 Nov | 32% | 321 | 20\n4 Nov | 32% | 410 | 8\n5 Nov | 32% | 452 | 15\n6 Nov | 32% | 495 | 12\n7 Nov | 31% | 223 | 11\n8 Nov | 31% | 582 | 12\n9 Nov | 56% | 5,179 | 78",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502374.207314,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"The price sat near 31-32% on thin trading for a week, then jumped to 56% on 9 Nov with much larger volume and 78 traders, which suggests new information. Biden's reduced public schedule after his cancer diagnosis argues against a high probability, so I keep the estimate near even.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 367,
+  "out_tok": 507,
+  "cost": 0.0002902
+ }
+}

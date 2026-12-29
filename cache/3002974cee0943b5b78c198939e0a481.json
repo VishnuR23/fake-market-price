@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 34% | 570 | 8\n8 Dec | 28% | 444 | 11\n9 Dec | 27% | 408 | 19\n10 Dec | 27% | 244 | 10\n11 Dec | 27% | 478 | 19\n12 Dec | 37% | 374 | 15\n13 Dec | 38% | 282 | 11\n14 Dec | 13% | 7,328 | 60",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502415.215134,
+ "out": {
+  "text": "{\"probability\":9,\"reason\":\"The sharp drop to 13% on much heavier trading suggests recent forecasts point away from a Christmas Day storm. The historical base rate of a significant winter storm hitting England on that specific day is also low, though forecasts 11 days out remain uncertain.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 349,
+  "out_tok": 204,
+  "cost": 0.002738
+ }
+}

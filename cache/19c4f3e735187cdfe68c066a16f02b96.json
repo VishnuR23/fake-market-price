@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502368.260654,
+ "out": {
+  "text": "{\"probability\": 25, \"reason\":\"The question's close date (3 Nov 2026) precedes today's date, and I lack the certified result. Collins has historically run well ahead of the GOP baseline (about 16 points ahead of Trump in 2020), but a 10-point gap in a difficult national environment is a high bar.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 146,
+  "out_tok": 581,
+  "cost": 0.00030510000000000004
+ }
+}

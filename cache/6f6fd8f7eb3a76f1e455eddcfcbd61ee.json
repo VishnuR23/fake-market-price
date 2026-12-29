@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Democrats win Maine and Alaska US Senate Election?\nThe question closes on 21 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502374.1766331,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"I don't have the actual results. Maine (Collins) and Alaska (Sullivan vs. Peltola) were both competitive, and a Democratic sweep of both would require winning two races that lean Republican, so I estimate roughly a one-in-four chance.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 450,
+  "cost": 0.0002387
+ }
+}

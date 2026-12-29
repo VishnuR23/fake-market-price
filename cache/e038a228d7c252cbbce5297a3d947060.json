@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502446.6126,
+ "out": {
+  "text": "{\"probability\":3,\"reason\":\"A complete decompilation of a major game is a much higher bar than extracting or analyzing its files, and the console release is especially difficult to reverse-engineer quickly. Even if GTA 6 releases in November, full decompilation within a month seems very unlikely.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 247,
+  "cost": 0.00013309999999999998
+ }
+}

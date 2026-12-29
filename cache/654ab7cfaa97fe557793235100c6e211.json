@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Cambridge Dictionary's 2026 Word of the Year be AI-related?\nThe question closes on 19 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 400 | 17\n3 Nov | 44% | 461 | 12\n4 Nov | 44% | 265 | 18\n5 Nov | 44% | 517 | 8\n6 Nov | 44% | 356 | 13\n7 Nov | 44% | 395 | 16\n8 Nov | 44% | 468 | 14\n9 Nov | 69% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502491.430049,
+ "out": {
+  "text": "{\"probability\":48,\"reason\":\"AI has been prominent enough to make an AI-related pick plausible, but Cambridge often chooses a broader cultural or language trend. The jump to 69% came from just one trader and 32 points, so I would give it little weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 256,
+  "out_tok": 327,
+  "cost": 0.0001891
+ }
+}

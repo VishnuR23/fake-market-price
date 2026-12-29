@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Joe Biden Speak at a Rally for a Senate or House candidate in Oct or Nov 2026?\nThe question closes on 22 November 2026.\n\nA prediction market currently puts the chance of yes at 56%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502492.138069,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"Biden has campaigned for congressional candidates before, but his age and reported serious health issues make a public rally appearance in late 2026 less likely. A rally appearance is possible, but I’d put the chance below the market’s estimate.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 117,
+  "out_tok": 249,
+  "cost": 0.00013619999999999998
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: \"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 43% | 303 | 14\n3 Nov | 47% | 421 | 10\n4 Nov | 50% | 418 | 13\n5 Nov | 56% | 224 | 8\n6 Nov | 62% | 335 | 15\n7 Nov | 63% | 517 | 10\n8 Nov | 61% | 353 | 16\n9 Nov | 43% | 37 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502240.99935,
+ "out": {
+  "text": "{\"probability\":2,\"reason\":\"Beating Endgame's roughly $357M domestic (about $1.2B global) opening is very unlikely for a December release facing Dune: Part Three, which also takes premium screens, and the December record is only about $260M. The thinly traded market price looks far too high, though I don't have current presale tracking to check against.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 315,
+  "out_tok": 397,
+  "cost": 0.0046
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic have the best public model when they IPO?\nThe question closes on 22 November 2026.\n\nA prediction market currently puts the chance of yes at 59%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502336.5429718,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"An Anthropic IPO before the 22 November 2026 close seems unlikely, and 'best public model' is ambiguous, so the market's 59% looks high. Anthropic has been competitive on leaderboards but leadership shifts often.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 334,
+  "cost": 0.0001826
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Cambridge Dictionary's 2026 Word of the Year be AI-related?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 44%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502545.3077319,
+ "out": {
+  "text": "{\"probability\":44,\"reason\":\"AI remains a prominent source of new vocabulary, but Cambridge could instead choose a word tied to another cultural or political trend. The market estimate looks reasonable without stronger evidence of a specific selection.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 162,
+  "cost": 0.000921
+ }
+}

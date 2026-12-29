@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Isar Aerospace's Spectrum rocket reach orbit on its third flight by December 10, 2026?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502263.253067,
+ "out": {
+  "text": "{\"probability\":18,\"reason\":\"Reaching orbit requires both a third flight before the deadline and a successful mission, leaving little margin for launch delays or technical setbacks.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 90,
+  "cost": 0.000555
+ }
+}

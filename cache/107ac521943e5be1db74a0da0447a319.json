@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?\nThe question closes on 19 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502463.478219,
+ "out": {
+  "text": "{\"probability\":72,\"reason\":\"The ranked Extreme Demon count is likely close to or already near the 1,668 threshold, and several weeks remain for newly ranked levels to add to it. The estimate is uncertain because the current count and ranking pace may vary.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 280,
+  "cost": 0.0001505
+ }
+}

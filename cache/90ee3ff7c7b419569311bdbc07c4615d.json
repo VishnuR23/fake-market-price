@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will the OpenClaw GitHub repo (openclaw/openclaw) reach 400,000 stars by December 15, 2026?\nThe question closes on 15 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 58% | 485 | 19\n17 Nov | 33% | 244 | 11\n18 Nov | 33% | 276 | 8\n19 Nov | 33% | 308 | 9\n20 Nov | 33% | 465 | 17\n21 Nov | 31% | 311 | 14\n22 Nov | 31% | 362 | 20\n23 Nov | 56% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502423.232301,
+ "out": {
+  "text": "{\"probability\":23,\"reason\":\"The market held around 31–33% for most of the week, and the jump to 56% rests on a single small trade, so it carries little weight. From memory, star growth has slowed sharply since the early-2026 surge, which makes closing any remaining gap in about three weeks doubtful, though I don't have the current star count.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 328,
+  "out_tok": 340,
+  "cost": 0.004056
+ }
+}

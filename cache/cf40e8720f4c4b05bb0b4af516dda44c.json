@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.\n\nA prediction market currently puts the chance of yes at 53%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502505.098288,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"Time usually selects an individual, but groups and collective designations are common enough to make this close to a coin flip. The market’s 53% estimate is a useful anchor.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 94,
+  "cost": 0.000581
+ }
+}

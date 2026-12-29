@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Democrats win Maine and Alaska US Senate Election?\nThe question closes on 21 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 51% | 480 | 17\n3 Nov | 51% | 449 | 19\n4 Nov | 51% | 229 | 18\n5 Nov | 51% | 403 | 17\n6 Nov | 51% | 436 | 12\n7 Nov | 51% | 446 | 12\n8 Nov | 51% | 474 | 20\n9 Nov | 26% | 29 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502443.926923,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"The flat 51% price through election week and a single small trade down to 26% are weak evidence, and I don't know the actual results. Winning both races is a joint outcome that was less than even before the election, and the latest move hints at unfavourable news.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 347,
+  "out_tok": 535,
+  "cost": 0.006044
+ }
+}

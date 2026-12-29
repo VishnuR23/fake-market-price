@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 37% | 419 | 19\n3 Nov | 37% | 449 | 16\n4 Nov | 28% | 258 | 20\n5 Nov | 32% | 202 | 20\n6 Nov | 32% | 347 | 9\n7 Nov | 32% | 216 | 8\n8 Nov | 29% | 515 | 16\n9 Nov | 17% | 27 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502447.692829,
+ "out": {
+  "text": "{\"probability\":18,\"reason\":\"A complete decompilation of a new, proprietary console game within a month would be a major reverse-engineering feat, even if leaks or early tools emerge. The latest market price is based on just one trader, so I give it little weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 254,
+  "out_tok": 329,
+  "cost": 0.0001899
+ }
+}

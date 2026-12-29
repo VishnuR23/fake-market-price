@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic IPO by Nov 20?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 53%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502380.5235,
+ "out": {
+  "text": "{\"probability\":52,\"reason\":\"I have no confirmed information on the current filing and roadshow status, so I lean heavily on the market price. The window to price and list by Nov 20 is tight, especially with Thanksgiving-week timing as a possible alternative.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 405,
+  "cost": 0.00436
+ }
+}

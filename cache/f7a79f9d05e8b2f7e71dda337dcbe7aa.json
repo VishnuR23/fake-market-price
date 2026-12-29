@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nA prediction market currently puts the chance of yes at 19%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502232.608685,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"Coca-Cola produced AI-heavy holiday ads in 2024 and 2025, which argues for a higher chance, but the market's 19% suggests traders expect a shift away from AI after backlash. I lean slightly above the market given the pattern.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 168,
+  "out_tok": 406,
+  "cost": 0.0002198
+ }
+}

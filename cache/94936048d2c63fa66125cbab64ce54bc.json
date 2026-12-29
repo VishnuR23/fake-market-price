@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Next White House Press Secretary announced before end of 2026?\nThe question closes on 5 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502340.299245,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"Karoline Leavitt is the current press secretary with no known announced departure, and the window closes 5 December, so a successor announcement in that span is unlikely absent a fresh departure I can't verify.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 136,
+  "out_tok": 323,
+  "cost": 0.0001751
+ }
+}

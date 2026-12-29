@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Isar Aerospace's Spectrum rocket reach orbit on its third flight by December 10, 2026?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 54% | 408 | 12\n10 Nov | 54% | 415 | 11\n11 Nov | 54% | 285 | 17\n12 Nov | 54% | 395 | 20\n13 Nov | 54% | 357 | 9\n14 Nov | 54% | 455 | 10\n15 Nov | 54% | 219 | 8\n16 Nov | 79% | 6,334 | 62",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502238.2775638,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"Rocket launches often slip, and reaching orbit on a new vehicle's third flight is far from certain, so my prior is lower than the market's 79%. The sudden price jump on 16 Nov with heavy volume suggests fresh news I can't verify, so I weight the market partly.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 324,
+  "out_tok": 523,
+  "cost": 0.0002939
+ }
+}

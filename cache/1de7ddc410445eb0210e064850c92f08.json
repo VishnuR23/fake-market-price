@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 53% | 471 | 16\n3 Nov | 53% | 361 | 18\n4 Nov | 53% | 503 | 12\n5 Nov | 53% | 357 | 15\n6 Nov | 53% | 594 | 11\n7 Nov | 53% | 461 | 19\n8 Nov | 53% | 363 | 15\n9 Nov | 78% | 24 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502471.244645,
+ "out": {
+  "text": "{\"probability\":65,\"reason\":\"The stable 53% price suggests uncertainty, while the jump to 78% came from only 24 points and one trader, so I would not take it at face value. A major advance could claim the prize by year-end, but the high threshold makes that far from certain.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 223,
+  "out_tok": 499,
+  "cost": 0.0002718
+ }
+}

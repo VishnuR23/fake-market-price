@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 592 | 18\n3 Nov | 44% | 307 | 15\n4 Nov | 44% | 462 | 13\n5 Nov | 44% | 528 | 15\n6 Nov | 44% | 419 | 15\n7 Nov | 44% | 315 | 14\n8 Nov | 44% | 394 | 10\n9 Nov | 69% | 4,889 | 106",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502243.3258271,
+ "out": {
+  "text": "{\"probability\":62,\"reason\":\"Coca-Cola used AI for its holiday ads in 2024 and 2025, and today's jump to 69% on far heavier trading suggests new information, though I can't see what it is. I discount it somewhat because a clear confirmation would likely have pushed the price higher, and backlash or a mostly live-action or reused ad could still make the answer no.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 359,
+  "out_tok": 502,
+  "cost": 0.005738
+ }
+}

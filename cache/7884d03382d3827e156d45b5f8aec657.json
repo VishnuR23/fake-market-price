@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Parsol Shield sunscreen be sold in the USA through Amazon to consumers by the end of 2026?\nThe question closes on 4 December 2026.\n\nA prediction market currently puts the chance of yes at 40%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502365.077044,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"Parsol Shield's US status depends on FDA sunscreen-ingredient rulemaking, which has been slow, and the window closes in under a month. The 40% market price suggests some known pending progress, so I shade it somewhat lower.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 176,
+  "out_tok": 561,
+  "cost": 0.00029810000000000004
+ }
+}

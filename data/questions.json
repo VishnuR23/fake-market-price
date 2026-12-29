@@ -1,0 +1,802 @@
+[
+ {
+  "id": "tyNgzgQQQc",
+  "question": "\"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?",
+  "url": "https://manifold.markets/Ziddletwix/avengers-doomsday-breaks-the-record",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "22 December 2026",
+  "prices": [
+   43,
+   47,
+   50,
+   56,
+   62,
+   63,
+   61,
+   68
+  ],
+  "outcome": 1,
+  "traders": 265
+ },
+ {
+  "id": "Aq22ZAEPsR",
+  "question": "Will GTA 6 be decompiled within a month of release",
+  "url": "https://manifold.markets/gallerdude/will-gta-6-be-decompiled-within-a-m",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "19 December 2026",
+  "prices": [
+   37,
+   37,
+   28,
+   32,
+   32,
+   32,
+   29,
+   42
+  ],
+  "outcome": 0,
+  "traders": 188
+ },
+ {
+  "id": "dLEZL5CLgc",
+  "question": "Will Anthropic IPO by Nov 20?",
+  "url": "https://manifold.markets/EriccNsnA/will-anthropic-ipo-by-nov-20",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "19 November 2026",
+  "prices": [
+   63,
+   58,
+   45,
+   41,
+   41,
+   46,
+   48,
+   53
+  ],
+  "outcome": 1,
+  "traders": 148
+ },
+ {
+  "id": "dP822ZztL8",
+  "question": "Will a Millennium Prize Problem be solved in December 2026?",
+  "url": "https://manifold.markets/00Cg9/will-a-millennium-prize-problem-be-Ltzs6A2zSg",
+  "date": "30 November 2026",
+  "snap": 1796058000000,
+  "closes": "20 December 2026",
+  "prices": [
+   39,
+   42,
+   36,
+   36,
+   36,
+   30,
+   30,
+   34
+  ],
+  "outcome": 1,
+  "traders": 58
+ },
+ {
+  "id": "lUSlZCgE2g",
+  "question": "Will Anthropic have the best public model when they IPO?",
+  "url": "https://manifold.markets/SG/will-anthropic-have-the-best-public",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "22 November 2026",
+  "prices": [
+   59,
+   59,
+   59,
+   59,
+   59,
+   59,
+   59,
+   59
+  ],
+  "outcome": 0,
+  "traders": 64
+ },
+ {
+  "id": "shSA2PtA6z",
+  "question": "Will the 2026 Time Person of the Year be a single person?",
+  "url": "https://manifold.markets/Jack1/will-the-2026-time-person-of-the-ye",
+  "date": "16 November 2026",
+  "snap": 1794848400000,
+  "closes": "10 December 2026",
+  "prices": [
+   40,
+   39,
+   45,
+   48,
+   44,
+   53,
+   53,
+   53
+  ],
+  "outcome": 1,
+  "traders": 41
+ },
+ {
+  "id": "IPlQIAOZ2C",
+  "question": "Will SpaceX successfully catch the Super Heavy booster during Starship Flight 16?",
+  "url": "https://manifold.markets/EG25/will-spacex-successfully-catch-the-uLcp9Acpg9",
+  "date": "23 November 2026",
+  "snap": 1795453200000,
+  "closes": "22 December 2026",
+  "prices": [
+   59,
+   59,
+   59,
+   59,
+   59,
+   59,
+   59,
+   59
+  ],
+  "outcome": 1,
+  "traders": 10
+ },
+ {
+  "id": "2UPO2Rd5Ig",
+  "question": "Next White House Press Secretary announced before end of 2026?",
+  "url": "https://manifold.markets/Jack1/next-white-house-press-secretary-an-QE9RCPUO8h",
+  "date": "23 November 2026",
+  "snap": 1795453200000,
+  "closes": "5 December 2026",
+  "prices": [
+   80,
+   80,
+   61,
+   63,
+   63,
+   66,
+   59,
+   58
+  ],
+  "outcome": 1,
+  "traders": 39
+ },
+ {
+  "id": "8N9EuE6gLN",
+  "question": "Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?",
+  "url": "https://manifold.markets/JaundicedBaboon/cocacolas-2026-christmas-commercial",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "25 December 2026",
+  "prices": [
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44
+  ],
+  "outcome": 0,
+  "traders": 34
+ },
+ {
+  "id": "0p6EREc6Rl",
+  "question": "Will Julie Anne Genter win Wellington Bays in 2026?",
+  "url": "https://manifold.markets/Jack1/will-julie-anne-genter-win-wellingt",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "24 November 2026",
+  "prices": [
+   71,
+   71,
+   71,
+   71,
+   71,
+   10,
+   49,
+   53
+  ],
+  "outcome": 1,
+  "traders": 32
+ },
+ {
+  "id": "IEgNIERph0",
+  "question": "Will Alibaba publish open weights for a Qwen 4 model on Hugging Face by November 25, 2026?",
+  "url": "https://manifold.markets/Terminator2/will-alibaba-publish-open-weights-f",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "25 November 2026",
+  "prices": [
+   83,
+   83,
+   83,
+   83,
+   61,
+   61,
+   61,
+   61
+  ],
+  "outcome": 0,
+  "traders": 31
+ },
+ {
+  "id": "RAUZsAPttc",
+  "question": "Will Palestinian-led parties vote to establish or join Israel's next government?",
+  "url": "https://manifold.markets/TonyBaloney/will-a-palestinianled-party-join-is",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "11 December 2026",
+  "prices": [
+   26,
+   26,
+   26,
+   29,
+   46,
+   46,
+   46,
+   46
+  ],
+  "outcome": 1,
+  "traders": 27
+ },
+ {
+  "id": "Ld2c9LR8ps",
+  "question": "AI bubble burst by June 30, 2027? [Polymarket]",
+  "url": "https://manifold.markets/vdb/ai-bubble-burst-by-june-30-2027-pol",
+  "date": "30 November 2026",
+  "snap": 1796058000000,
+  "closes": "17 December 2026",
+  "prices": [
+   18,
+   42,
+   52,
+   36,
+   36,
+   40,
+   36,
+   38
+  ],
+  "outcome": 1,
+  "traders": 27
+ },
+ {
+  "id": "2ZtQN6pNdN",
+  "question": "Klingbeil steps down as SPD leader before the end of 2026",
+  "url": "https://manifold.markets/AmadeoBordiga/klingbeil-steps-down-as-spd-leader",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "16 December 2026",
+  "prices": [
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36,
+   36
+  ],
+  "outcome": 1,
+  "traders": 24
+ },
+ {
+  "id": "yuhcNNPAgh",
+  "question": "Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?",
+  "url": "https://manifold.markets/andrew91572/will-aredl-have-over-1668-ranked-ex",
+  "date": "30 November 2026",
+  "snap": 1796058000000,
+  "closes": "19 December 2026",
+  "prices": [
+   32,
+   32,
+   31,
+   31,
+   31,
+   31,
+   31,
+   31
+  ],
+  "outcome": 1,
+  "traders": 21
+ },
+ {
+  "id": "8zQ8E6Lu6q",
+  "question": "Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)",
+  "url": "https://manifold.markets/JimMcMillan/will-anthropics-frontierrelease-pau",
+  "date": "14 December 2026",
+  "snap": 1797267600000,
+  "closes": "22 December 2026",
+  "prices": [
+   37,
+   42,
+   43,
+   43,
+   43,
+   57,
+   53,
+   52
+  ],
+  "outcome": 1,
+  "traders": 20
+ },
+ {
+  "id": "D51c5d5e14",
+  "question": "Will Chuck Schumer announce he’s not running for reelection before EOY 2027?",
+  "url": "https://manifold.markets/JasonMendoza2008/will-chuck-schumer-announce-hes-not-SS2862q5dt",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "8 December 2026",
+  "prices": [
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "outcome": 1,
+  "traders": 19
+ },
+ {
+  "id": "RZqSLQS8lC",
+  "question": "Will an NVIDIA executive say \"bubble\" on NVIDIA's November 17 earnings call?",
+  "url": "https://manifold.markets/Terminator2/will-an-nvidia-executive-say-bubble",
+  "date": "16 November 2026",
+  "snap": 1794848400000,
+  "closes": "18 November 2026",
+  "prices": [
+   31,
+   31,
+   31,
+   20,
+   33,
+   33,
+   30,
+   34
+  ],
+  "outcome": 0,
+  "traders": 19
+ },
+ {
+  "id": "N6I8AtlP0z",
+  "question": "Will Trump have a veto overridden before leaving office?",
+  "url": "https://manifold.markets/Sketchy/will-trump-have-a-veto-overridden-b",
+  "date": "16 November 2026",
+  "snap": 1794848400000,
+  "closes": "17 December 2026",
+  "prices": [
+   45,
+   45,
+   45,
+   45,
+   45,
+   45,
+   45,
+   45
+  ],
+  "outcome": 1,
+  "traders": 18
+ },
+ {
+  "id": "D80cc0d9a8",
+  "question": "Will the ARC-AGI grand prize be claimed by end of 2026?",
+  "url": "https://manifold.markets/JasonMendoza2008/will-the-arcagi-grand-prize-be-clai-ORgu8ZU9Cg",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "7 December 2026",
+  "prices": [
+   53,
+   53,
+   53,
+   53,
+   53,
+   53,
+   53,
+   53
+  ],
+  "outcome": 1,
+  "traders": 18
+ },
+ {
+  "id": "8O8RECQhCO",
+  "question": "Will something AI-related top the OpenAI swarm incidents by Thanksgiving?",
+  "url": "https://manifold.markets/WilliamEhlhardt/will-something-airelated-top-the-op",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "25 November 2026",
+  "prices": [
+   44,
+   44,
+   31,
+   31,
+   31,
+   36,
+   36,
+   36
+  ],
+  "outcome": 0,
+  "traders": 17
+ },
+ {
+  "id": "5CS9UdSZU6",
+  "question": "Will there be a Winter Storm in England on Christmas day?",
+  "url": "https://manifold.markets/RikkiDScott/will-there-be-a-winter-storm-in-eng",
+  "date": "14 December 2026",
+  "snap": 1797267600000,
+  "closes": "25 December 2026",
+  "prices": [
+   34,
+   28,
+   27,
+   27,
+   27,
+   37,
+   38,
+   38
+  ],
+  "outcome": 0,
+  "traders": 17
+ },
+ {
+  "id": "qSQgczgUEy",
+  "question": "Next James Bond is Callum Turner or Aaron Taylor-Johnson?",
+  "url": "https://manifold.markets/Jack1/next-james-bond-is-callum-turner-or",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "16 November 2026",
+  "prices": [
+   25,
+   69,
+   57,
+   57,
+   57,
+   57,
+   57,
+   41
+  ],
+  "outcome": 0,
+  "traders": 16
+ },
+ {
+  "id": "20tUNuCO6l",
+  "question": "Will Ulf Kristersson form a government as a result of the 2026 Elections?",
+  "url": "https://manifold.markets/TheDucksFan/will-ulf-kristersson-form-a-governm",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "30 November 2026",
+  "prices": [
+   24,
+   24,
+   27,
+   27,
+   27,
+   42,
+   42,
+   50
+  ],
+  "outcome": 1,
+  "traders": 14
+ },
+ {
+  "id": "cNdUpCy586",
+  "question": "Will Ulrich Siegmund become the Prime Minister of Saxony-Anhalt by the end of the year (2026)?",
+  "url": "https://manifold.markets/NFNL2zc/will-ulrich-siegmund-become-the-pri",
+  "date": "23 November 2026",
+  "snap": 1795453200000,
+  "closes": "11 December 2026",
+  "prices": [
+   75,
+   75,
+   75,
+   75,
+   64,
+   64,
+   64,
+   64
+  ],
+  "outcome": 1,
+  "traders": 14
+ },
+ {
+  "id": "Ru6ZgnyR8N",
+  "question": "Will the OpenClaw GitHub repo (openclaw/openclaw) reach 400,000 stars by December 15, 2026?",
+  "url": "https://manifold.markets/Terminator2/will-the-openclaw-github-repo-openc",
+  "date": "23 November 2026",
+  "snap": 1795453200000,
+  "closes": "15 December 2026",
+  "prices": [
+   58,
+   33,
+   33,
+   33,
+   33,
+   31,
+   31,
+   31
+  ],
+  "outcome": 0,
+  "traders": 14
+ },
+ {
+  "id": "AACnnu0Un9",
+  "question": "Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?",
+  "url": "https://manifold.markets/Terminator2/will-any-ai-beat-gpt62-astras-103-7",
+  "date": "7 December 2026",
+  "snap": 1796662800000,
+  "closes": "10 December 2026",
+  "prices": [
+   76,
+   76,
+   71,
+   71,
+   71,
+   46,
+   46,
+   46
+  ],
+  "outcome": 1,
+  "traders": 14
+ },
+ {
+  "id": "N5zQztqPgc",
+  "question": "Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?",
+  "url": "https://manifold.markets/PhilipDowdell/will-anthropic-release-its-perplexi",
+  "date": "30 November 2026",
+  "snap": 1796058000000,
+  "closes": "4 December 2026",
+  "prices": [
+   36,
+   34,
+   34,
+   34,
+   34,
+   34,
+   34,
+   34
+  ],
+  "outcome": 1,
+  "traders": 13
+ },
+ {
+  "id": "L6L8tuqPNE",
+  "question": "Will the Philippine Senate acquit Vice President Sara Duterte in her impeachment trial?",
+  "url": "https://manifold.markets/Theo6UONL/will-the-philippine-senate-acquit-v",
+  "date": "7 December 2026",
+  "snap": 1796662800000,
+  "closes": "17 December 2026",
+  "prices": [
+   54,
+   54,
+   54,
+   54,
+   54,
+   54,
+   54,
+   54
+  ],
+  "outcome": 0,
+  "traders": 12
+ },
+ {
+  "id": "OyOE9nuQd2",
+  "question": "Will Parsol Shield sunscreen be sold in the USA through Amazon to consumers by the end of 2026?",
+  "url": "https://manifold.markets/strutheo/will-parsol-shield-sunscreen-be-sol",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "4 December 2026",
+  "prices": [
+   65,
+   65,
+   65,
+   65,
+   65,
+   65,
+   65,
+   65
+  ],
+  "outcome": 1,
+  "traders": 12
+ },
+ {
+  "id": "Dff82c93fe",
+  "question": "Will Josh Shapiro get 60.00% or more of the vote in 2026 Pennsylvania Governor election?",
+  "url": "https://manifold.markets/JasonMendoza2008/will-josh-shapiro-get-6000-or-more-znEP5LsluZ",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "19 November 2026",
+  "prices": [
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61,
+   61
+  ],
+  "outcome": 1,
+  "traders": 11
+ },
+ {
+  "id": "8ZAzIR8CSn",
+  "question": "Will Susan Collins (Maine) Outperform outperform Republicans by 10%?",
+  "url": "https://manifold.markets/HillaryClinton/will-susan-collins-maine-outperform",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "3 November 2026",
+  "prices": [
+   40,
+   40,
+   39,
+   39,
+   39,
+   39,
+   39,
+   39
+  ],
+  "outcome": 0,
+  "traders": 11
+ },
+ {
+  "id": "qq0hLAqq2I",
+  "question": "Will Isar Aerospace's Spectrum rocket reach orbit on its third flight by December 10, 2026?",
+  "url": "https://manifold.markets/Terminator2/will-isar-aerospaces-spectrum-rocke",
+  "date": "16 November 2026",
+  "snap": 1794848400000,
+  "closes": "10 December 2026",
+  "prices": [
+   54,
+   54,
+   54,
+   54,
+   54,
+   54,
+   54,
+   54
+  ],
+  "outcome": 0,
+  "traders": 10
+ },
+ {
+  "id": "NsLz2nPlyE",
+  "question": "Will any AI model outscore Claude Fable 5.2 on the Artificial Analysis Intelligence Index on November 30, 2026?",
+  "url": "https://manifold.markets/Terminator2/will-any-ai-model-outscore-claude-f",
+  "date": "16 November 2026",
+  "snap": 1794848400000,
+  "closes": "30 November 2026",
+  "prices": [
+   25,
+   28,
+   36,
+   36,
+   36,
+   36,
+   36,
+   40
+  ],
+  "outcome": 0,
+  "traders": 10
+ },
+ {
+  "id": "AAt8pLpq5g",
+  "question": "Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?",
+  "url": "https://manifold.markets/Terminator2/will-the-faadot-blame-installer-or",
+  "date": "30 November 2026",
+  "snap": 1796058000000,
+  "closes": "18 December 2026",
+  "prices": [
+   41,
+   41,
+   41,
+   41,
+   41,
+   41,
+   41,
+   41
+  ],
+  "outcome": 1,
+  "traders": 8
+ },
+ {
+  "id": "hEglsCtRZ5",
+  "question": "Will Cambridge Dictionary's 2026 Word of the Year be AI-related?",
+  "url": "https://manifold.markets/Terminator2/will-cambridge-dictionarys-2026-wor",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "19 November 2026",
+  "prices": [
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44,
+   44
+  ],
+  "outcome": 0,
+  "traders": 8
+ },
+ {
+  "id": "D7e531d7cd",
+  "question": "Will Joe Biden Speak at a Rally for a Senate or House candidate in Oct or Nov 2026?",
+  "url": "https://manifold.markets/JasonMendoza2008/will-joe-biden-speak-at-a-rally-for-n0UO8slp8g",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "22 November 2026",
+  "prices": [
+   32,
+   32,
+   32,
+   32,
+   32,
+   31,
+   31,
+   31
+  ],
+  "outcome": 0,
+  "traders": 8
+ },
+ {
+  "id": "D842b61798",
+  "question": "Democrats win Maine and Alaska US Senate Election?",
+  "url": "https://manifold.markets/JasonMendoza2008/democrats-win-maine-and-alaska-us-s-2lqltyASRO",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "21 November 2026",
+  "prices": [
+   51,
+   51,
+   51,
+   51,
+   51,
+   51,
+   51,
+   51
+  ],
+  "outcome": 1,
+  "traders": 8
+ },
+ {
+  "id": "zEuhZdCOtQ",
+  "question": "Will Anthropic's market cap on the day of their IPO be above 2 trillion?",
+  "url": "https://manifold.markets/BenAybar/will-anthropics-market-cap-on-the-o",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "19 November 2026",
+  "prices": [
+   38,
+   41,
+   41,
+   41,
+   37,
+   35,
+   35,
+   35
+  ],
+  "outcome": 0,
+  "traders": 50
+ },
+ {
+  "id": "uSESps8cpy",
+  "question": "Will Trump's next press secretary be a woman with blonde hair? Can be dyed or natural",
+  "url": "https://manifold.markets/strutheo/will-trumps-next-press-secretary-be",
+  "date": "9 November 2026",
+  "snap": 1794243600000,
+  "closes": "5 December 2026",
+  "prices": [
+   43,
+   43,
+   43,
+   43,
+   43,
+   43,
+   40,
+   42
+  ],
+  "outcome": 0,
+  "traders": 27
+ }
+]

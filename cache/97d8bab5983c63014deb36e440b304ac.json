@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 40% | 320 | 19\n10 Nov | 39% | 234 | 17\n11 Nov | 45% | 351 | 17\n12 Nov | 48% | 414 | 19\n13 Nov | 44% | 200 | 16\n14 Nov | 53% | 563 | 19\n15 Nov | 53% | 503 | 13\n16 Nov | 28% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502388.851615,
+ "out": {
+  "text": "{\"probability\":57,\"reason\":\"Time has picked a single individual in roughly 60% of recent years, and there are plausible solo candidates as well as group or concept choices. The market has hovered around 40–53%, and the latest drop to 28% rests on one very thin trade, so I give it little weight.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 304,
+  "out_tok": 590,
+  "cost": 0.006508
+ }
+}

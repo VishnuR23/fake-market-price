@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nA prediction market currently puts the chance of yes at 69%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502258.8261209,
+ "out": {
+  "text": "{\"probability\":72,\"reason\":\"Coca-Cola has used AI extensively in recent Christmas advertising, making continued use plausible. The company could still change direction following criticism of earlier campaigns.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 93,
+  "cost": 0.000575
+ }
+}

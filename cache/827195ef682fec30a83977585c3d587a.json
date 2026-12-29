@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Next James Bond is Callum Turner or Aaron Taylor-Johnson?\nThe question closes on 16 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 25% | 396 | 19\n3 Nov | 69% | 332 | 15\n4 Nov | 57% | 441 | 20\n5 Nov | 57% | 261 | 15\n6 Nov | 57% | 525 | 14\n7 Nov | 57% | 312 | 14\n8 Nov | 57% | 590 | 9\n9 Nov | 16% | 5,670 | 106",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502417.880957,
+ "out": {
+  "text": "{\"probability\":11,\"reason\":\"The sharp fall to 16% on far heavier trading suggests fresh news or reporting pointing away from both actors. I don't know what that news is, so I lean slightly below the market, allowing for the chance that it is only rumour.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 314,
+  "out_tok": 402,
+  "cost": 0.004648
+ }
+}

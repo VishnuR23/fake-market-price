@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will something AI-related top the OpenAI swarm incidents by Thanksgiving?\nThe question closes on 25 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 304 | 11\n3 Nov | 44% | 276 | 19\n4 Nov | 31% | 353 | 17\n5 Nov | 31% | 376 | 10\n6 Nov | 31% | 468 | 18\n7 Nov | 36% | 370 | 8\n8 Nov | 36% | 537 | 13\n9 Nov | 61% | 7,014 | 107",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502354.348007,
+ "out": {
+  "text": "{\"probability\":58,\"reason\":\"The market has moved to 61% on a sharp spike in volume (7,014 points, 107 traders) on 9 Nov, suggesting fresh news. The question is vague about what 'topping' the incidents list means, so I shade slightly toward the market's price rather than past it.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 315,
+  "out_tok": 265,
+  "cost": 0.000164
+ }
+}

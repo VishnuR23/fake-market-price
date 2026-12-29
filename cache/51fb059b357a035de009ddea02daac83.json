@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will an NVIDIA executive say \"bubble\" on NVIDIA's November 17 earnings call?\nThe question closes on 18 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502465.9208472,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"AI-bubble concerns are likely to come up on the call, and an executive may use the word while addressing them. But NVIDIA may avoid the term or discuss demand without saying it.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 100,
+  "out_tok": 191,
+  "cost": 0.0001055
+ }
+}

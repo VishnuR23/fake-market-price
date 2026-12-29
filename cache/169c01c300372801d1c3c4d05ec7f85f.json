@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will something AI-related top the OpenAI swarm incidents by Thanksgiving?\nThe question closes on 25 November 2026.\n\nA prediction market currently puts the chance of yes at 61%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502471.553874,
+ "out": {
+  "text": "{\"probability\":58,\"reason\":\"AI-related news is frequent, so another story could plausibly surpass the OpenAI swarm incidents in attention over the next couple of weeks. The wording and threshold for “top” are unclear, which tempers confidence.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 109,
+  "out_tok": 270,
+  "cost": 0.0001459
+ }
+}

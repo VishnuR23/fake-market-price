@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 34% | 570 | 8\n8 Dec | 28% | 444 | 11\n9 Dec | 27% | 408 | 19\n10 Dec | 27% | 244 | 10\n11 Dec | 27% | 478 | 19\n12 Dec | 37% | 374 | 15\n13 Dec | 38% | 282 | 11\n14 Dec | 13% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502415.585312,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"A true winter storm hitting England on one specific day is climatologically uncommon, and at 11 days out there is little reliable forecast skill to raise that. The market's higher prices rest on thin trading, and the latest drop to 13% points the same way, though the resolution criteria for \\\"winter storm\\\" are unclear.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 304,
+  "out_tok": 305,
+  "cost": 0.003658
+ }
+}

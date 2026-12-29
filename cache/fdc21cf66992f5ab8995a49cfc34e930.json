@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 37% | 324 | 10\n8 Dec | 42% | 343 | 13\n9 Dec | 43% | 275 | 20\n10 Dec | 43% | 215 | 12\n11 Dec | 43% | 455 | 9\n12 Dec | 57% | 514 | 19\n13 Dec | 53% | 558 | 19\n14 Dec | 77% | 6,742 | 113",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502350.0534132,
+ "out": {
+  "text": "{\"probability\":70,\"reason\":\"The price jumped to 77% on 14 Dec on much higher volume (6,742 points, 113 traders), which suggests real information rather than a thin-market move. I shade it down somewhat because I know nothing about the pause's terms or how it is expected to end.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 370,
+  "out_tok": 302,
+  "cost": 0.000188
+ }
+}

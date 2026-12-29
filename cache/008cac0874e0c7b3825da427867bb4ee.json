@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 32% | 491 | 9\n24 Nov | 32% | 560 | 9\n25 Nov | 31% | 352 | 15\n26 Nov | 31% | 255 | 13\n27 Nov | 31% | 326 | 17\n28 Nov | 31% | 235 | 14\n29 Nov | 31% | 363 | 15\n30 Nov | 56% | 4,441 | 87",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502465.134494,
+ "out": {
+  "text": "{\"probability\":56,\"reason\":\"The sharp move to 56% came with substantially more trading and traders than earlier days, so it may reflect new information. With a month left, crossing the threshold is plausible, though I can’t verify the current count or how quickly the list is growing.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 265,
+  "out_tok": 409,
+  "cost": 0.000231
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Next White House Press Secretary announced before end of 2026?\nThe question closes on 5 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 80% | 518 | 16\n17 Nov | 80% | 261 | 14\n18 Nov | 61% | 446 | 20\n19 Nov | 63% | 283 | 10\n20 Nov | 63% | 265 | 11\n21 Nov | 66% | 468 | 8\n22 Nov | 59% | 482 | 13\n23 Nov | 33% | 33 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502509.116323,
+ "out": {
+  "text": "{\"probability\":52,\"reason\":\"The market fell from 80% to 59% over the previous week, suggesting declining expectations. The latest 33% price came from just one trader, so I give it limited weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 219,
+  "out_tok": 120,
+  "cost": 0.000819
+ }
+}

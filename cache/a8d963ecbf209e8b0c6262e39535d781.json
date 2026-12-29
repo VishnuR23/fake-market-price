@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Cambridge Dictionary's 2026 Word of the Year be AI-related?\nThe question closes on 19 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 400 | 17\n3 Nov | 44% | 461 | 12\n4 Nov | 44% | 265 | 18\n5 Nov | 44% | 517 | 8\n6 Nov | 44% | 356 | 13\n7 Nov | 44% | 395 | 16\n8 Nov | 44% | 468 | 14\n9 Nov | 69% | 4,780 | 89",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502544.881085,
+ "out": {
+  "text": "{\"probability\":70,\"reason\":\"The market’s jump to 69% on much heavier trading suggests new information favoring an AI-related choice. The final selection remains uncertain.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 223,
+  "out_tok": 114,
+  "cost": 0.000793
+ }
+}

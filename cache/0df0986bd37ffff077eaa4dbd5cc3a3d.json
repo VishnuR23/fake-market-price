@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic IPO by Nov 20?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 78%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502500.748234,
+ "out": {
+  "text": "{\"probability\":65,\"reason\":\"The market’s 78% estimate is strong evidence, but the short time remaining makes an IPO uncertain without independently verified details about its status.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 126,
+  "cost": 0.000735
+ }
+}

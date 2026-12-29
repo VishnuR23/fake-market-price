@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.\n\nA prediction market currently puts the chance of yes at 61%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502402.2664268,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"I have no information on the events behind the market's 61%, which suggests a serious SPD leadership crisis after my knowledge ends. I discount it because SPD leaders serving as vice chancellor rarely resign abruptly and the window is short.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 491,
+  "cost": 0.00523
+ }
+}

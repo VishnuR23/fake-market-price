@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Next James Bond is Callum Turner or Aaron Taylor-Johnson?\nThe question closes on 16 November 2026.\n\nA prediction market currently puts the chance of yes at 41%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502356.86013,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"The question closes in one week, and an official casting announcement is unlikely in that window, so a Yes resolution looks less likely than the 41% market price suggests. The question's wording is also ambiguous, which adds uncertainty.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 166,
+  "out_tok": 392,
+  "cost": 0.0002126
+ }
+}

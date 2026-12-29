@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic have the best public model when they IPO?\nThe question closes on 22 November 2026.\n\nA prediction market currently puts the chance of yes at 34%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502384.776063,
+ "out": {
+  "text": "{\"probability\":32,\"reason\":\"I have no reliable information on the current model rankings, the IPO date or the resolution criteria, so I stay close to the market's 34%. Competing releases from OpenAI or Google around the listing could cost Anthropic the top spot, which nudges me slightly lower.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 275,
+  "cost": 0.003062
+ }
+}

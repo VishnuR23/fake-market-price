@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Cambridge Dictionary's 2026 Word of the Year be AI-related?\nThe question closes on 19 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502437.6784809,
+ "out": {
+  "text": "{\"probability\":18,\"reason\":\"Cambridge has picked an AI-related word only occasionally, such as 'hallucinate' in 2023, while recent choices like 'manifest' and 'parasocial' were mainly about wider culture. AI is still prominent in 2026, but Cambridge's lookup-driven selection leaves many non-AI candidates.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 146,
+  "out_tok": 309,
+  "cost": 0.003382
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 37% | 419 | 19\n3 Nov | 37% | 449 | 16\n4 Nov | 28% | 258 | 20\n5 Nov | 32% | 202 | 20\n6 Nov | 32% | 347 | 9\n7 Nov | 32% | 216 | 8\n8 Nov | 29% | 515 | 16\n9 Nov | 17% | 5,229 | 61",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502380.000981,
+ "out": {
+  "text": "{\"probability\":3,\"reason\":\"GTA 6 launches 19 November on consoles only, and decompiling such a huge, protected game within a month is close to impossible, even with AI tools. The market's sharp drop on much heavier trading supports a low figure, with a small allowance for a loose reading of \\\"decompiled\\\".\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 347,
+  "out_tok": 354,
+  "cost": 0.004234
+ }
+}

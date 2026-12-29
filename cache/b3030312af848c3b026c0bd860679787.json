@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Trump's next press secretary be a woman with blonde hair? Can be dyed or natural\nThe question closes on 5 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502550.6996639,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"Trump’s recent communications teams have included several prominent blonde women, making that outcome slightly more likely than not. The identity and timing of the next press secretary remain uncertain.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 101,
+  "out_tok": 104,
+  "cost": 0.000621
+ }
+}

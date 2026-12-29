@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502499.5309608,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"Partial decompilation may happen quickly, but producing a meaningful decompilation of a large, protected game within a month would be difficult. The outcome also depends on what the question counts as decompiled.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 153,
+  "cost": 0.000861
+ }
+}

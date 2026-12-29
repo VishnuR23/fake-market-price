@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Palestinian-led parties vote to establish or join Israel's next government?\nThe question closes on 11 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502460.5654862,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"Arab-led parties have previously helped establish an Israeli government, and a close election could make their support pivotal. But political tensions and reluctance among major Jewish-led parties to rely on Arab support make it more likely they will remain outside the governing arrangement.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 97,
+  "out_tok": 317,
+  "cost": 0.0001682
+ }
+}

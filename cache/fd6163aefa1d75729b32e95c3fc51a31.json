@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 37% | 324 | 10\n8 Dec | 42% | 343 | 13\n9 Dec | 43% | 275 | 20\n10 Dec | 43% | 215 | 12\n11 Dec | 43% | 455 | 9\n12 Dec | 57% | 514 | 19\n13 Dec | 53% | 558 | 19\n14 Dec | 27% | 6,742 | 113",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502464.6866481,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"The market’s sharp drop to 27% on unusually high trading volume is strong evidence against a release, and only a few weeks remain. A late announcement is possible, but the pause is more likely to continue past January 6.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 236,
+  "out_tok": 160,
+  "cost": 0.0001036
+ }
+}

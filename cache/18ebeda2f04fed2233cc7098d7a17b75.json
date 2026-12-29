@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.\n\nA prediction market currently puts the chance of yes at 38%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502473.0350761,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"A winter storm affecting England on a specific day is possible in late December, but it is not the most likely outcome. With forecasts still too distant to be reliable, I’d put the chance somewhat below the market’s 38%.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 250,
+  "cost": 0.00013580000000000002
+ }
+}

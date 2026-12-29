@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will a Millennium Prize Problem be solved in December 2026?\nThe question closes on 20 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 39% | 516 | 13\n24 Nov | 42% | 365 | 20\n25 Nov | 36% | 236 | 16\n26 Nov | 36% | 219 | 17\n27 Nov | 36% | 542 | 8\n28 Nov | 30% | 410 | 8\n29 Nov | 30% | 362 | 16\n30 Nov | 9% | 5,151 | 112",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502336.493511,
+ "out": {
+  "text": "{\"probability\":6,\"reason\":\"Only the Poincaré conjecture has been resolved, and Clay Institute awards require two years after publication, so an official solution in this window is very unlikely. The jump to 9% on heavy volume suggests a recent claim or news, which keeps this above a bare base rate.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 308,
+  "out_tok": 360,
+  "cost": 0.0002108
+ }
+}

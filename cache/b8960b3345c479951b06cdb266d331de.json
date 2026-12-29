@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.\n\nA prediction market currently puts the chance of yes at 39%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502367.875617,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"The election occurred before today, so the outcome is already fixed, but I don't know the result. Collins has historically run well ahead of Maine Republicans, which makes a 10-point outperformance plausible but far from certain, and the 39% market price is a reasonable anchor.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 167,
+  "out_tok": 501,
+  "cost": 0.0002672
+ }
+}

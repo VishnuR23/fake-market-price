@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 7 December 2026.\nQuestion: Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n30 Nov | 76% | 424 | 19\n1 Dec | 76% | 370 | 13\n2 Dec | 71% | 345 | 12\n3 Dec | 71% | 293 | 11\n4 Dec | 71% | 553 | 11\n5 Dec | 46% | 432 | 10\n6 Dec | 46% | 374 | 14\n7 Dec | 71% | 4,770 | 77",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502424.1173608,
+ "out": {
+  "text": "{\"probability\":70,\"reason\":\"The latest price of 71% rests on far heavier trading (77 traders, 4,770 points) than earlier days, so I give it substantial weight. I have no independent information on GPT-6.2 Astra or on pending Epoch results, and beating 7 of 68 within about three weeks depends on a new model or run being released and scored in time.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 391,
+  "out_tok": 378,
+  "cost": 0.004562
+ }
+}

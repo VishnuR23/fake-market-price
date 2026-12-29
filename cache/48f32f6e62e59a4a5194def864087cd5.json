@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 34% | 570 | 8\n8 Dec | 28% | 444 | 11\n9 Dec | 27% | 408 | 19\n10 Dec | 27% | 244 | 10\n11 Dec | 27% | 478 | 19\n12 Dec | 37% | 374 | 15\n13 Dec | 38% | 282 | 11\n14 Dec | 13% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502527.579272,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"The 13% price reflects just one trader and little volume, so it is less reliable than the previous 38% price. The drop may nevertheless signal a less favorable weather forecast.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 253,
+  "out_tok": 80,
+  "cost": 0.000653
+ }
+}

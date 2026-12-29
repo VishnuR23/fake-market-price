@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 16 November 2026.\nQuestion: Will any AI model outscore Claude Fable 5.2 on the Artificial Analysis Intelligence Index on November 30, 2026?\nThe question closes on 30 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 25% | 379 | 18\n10 Nov | 28% | 432 | 13\n11 Nov | 36% | 461 | 15\n12 Nov | 36% | 424 | 17\n13 Nov | 36% | 572 | 18\n14 Nov | 36% | 474 | 16\n15 Nov | 36% | 425 | 16\n16 Nov | 15% | 31 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502541.948104,
+ "out": {
+  "text": "{\"probability\":34,\"reason\":\"The market was stable at 36% for several days with broader participation. The drop to 15% reflects just one trader and little volume, so it is less informative.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 269,
+  "out_tok": 81,
+  "cost": 0.000674
+ }
+}

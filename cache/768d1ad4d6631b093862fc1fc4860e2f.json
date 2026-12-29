@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will an NVIDIA executive say \"bubble\" on NVIDIA's November 17 earnings call?\nThe question closes on 18 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502405.665728,
+ "out": {
+  "text": "{\"probability\":6,\"reason\":\"Jensen Huang addressed \\\"AI bubble\\\" talk directly on the November 2025 call, but executives rarely use the word on earnings calls and tend to make the case through demand and ROI language instead. An analyst using it or current market jitters could prompt it, but that remains unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 335,
+  "cost": 0.003652
+ }
+}

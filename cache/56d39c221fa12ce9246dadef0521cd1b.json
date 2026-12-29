@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nA prediction market currently puts the chance of yes at 27%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502519.035925,
+ "out": {
+  "text": "{\"probability\":27,\"reason\":\"The market estimate is a useful baseline. I have no independent evidence of an imminent generally available Opus or Fable release that would justify a substantial adjustment.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 124,
+  "out_tok": 81,
+  "cost": 0.000529
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Trump's next press secretary be a woman with blonde hair? Can be dyed or natural\nThe question closes on 5 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 43% | 490 | 12\n3 Nov | 43% | 409 | 17\n4 Nov | 43% | 401 | 14\n5 Nov | 43% | 375 | 13\n6 Nov | 43% | 246 | 9\n7 Nov | 43% | 458 | 10\n8 Nov | 40% | 383 | 8\n9 Nov | 17% | 31 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502552.862237,
+ "out": {
+  "text": "{\"probability\":39,\"reason\":\"The earlier market price was around 40–43%; the drop to 17% came from just one trader and little volume, so it is weak evidence on its own.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 259,
+  "out_tok": 129,
+  "cost": 0.000904
+ }
+}

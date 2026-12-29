@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502422.1150348,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"Only about three weeks remain, so a stronger model would have to be released or announced and then scored on this benchmark in time, during a typically quiet holiday period. I have no knowledge of any pending result that would exceed 7 of 68, though a fast new release or a higher-compute rerun could do it.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 179,
+  "out_tok": 336,
+  "cost": 0.003718
+ }
+}

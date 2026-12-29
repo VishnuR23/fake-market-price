@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will SpaceX successfully catch the Super Heavy booster during Starship Flight 16?\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 59% | 450 | 20\n17 Nov | 59% | 440 | 14\n18 Nov | 59% | 334 | 11\n19 Nov | 59% | 554 | 16\n20 Nov | 59% | 310 | 19\n21 Nov | 59% | 418 | 14\n22 Nov | 59% | 354 | 12\n23 Nov | 34% | 29 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502389.640405,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"With the question closing in under a month, a Flight 16 launch with a booster catch attempt before then looks doubtful, and a catch also requires the attempt to go ahead and succeed. The drop to 34% rests on a single small trade, but it may reflect unfavourable news that I can't verify.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 315,
+  "out_tok": 460,
+  "cost": 0.00523
+ }
+}

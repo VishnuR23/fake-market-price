@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?\nThe question closes on 4 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 36% | 292 | 19\n24 Nov | 34% | 229 | 17\n25 Nov | 34% | 535 | 13\n26 Nov | 34% | 380 | 15\n27 Nov | 34% | 312 | 19\n28 Nov | 34% | 269 | 17\n29 Nov | 34% | 436 | 16\n30 Nov | 9% | 28 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502480.9617448,
+ "out": {
+  "text": "{\"probability\":27,\"reason\":\"Anthropic is unlikely to publish perplexity scores across several frontier models on such a short timeline, and these metrics are not commonly disclosed. The earlier market price had substantially more trading behind it than the sharp drop on 30 November, so I give that drop limited weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 264,
+  "out_tok": 291,
+  "cost": 0.0001719
+ }
+}

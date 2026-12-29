@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will something AI-related top the OpenAI swarm incidents by Thanksgiving?\nThe question closes on 25 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 304 | 11\n3 Nov | 44% | 276 | 19\n4 Nov | 31% | 353 | 17\n5 Nov | 31% | 376 | 10\n6 Nov | 31% | 468 | 18\n7 Nov | 36% | 370 | 8\n8 Nov | 36% | 537 | 13\n9 Nov | 11% | 7,014 | 107",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502414.11968,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"The latest price of 11% rests on far more volume and traders (7,014 points, 107 traders) than the earlier, thinly traded prices, so it carries much more weight. With about two weeks left, an AI event big enough to clearly surpass a major incident is unlikely, so I estimate slightly below the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 358,
+  "out_tok": 258,
+  "cost": 0.003296
+ }
+}

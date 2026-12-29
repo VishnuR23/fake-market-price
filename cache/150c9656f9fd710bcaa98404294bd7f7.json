@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: AI bubble burst by June 30, 2027? [Polymarket]\nThe question closes on 17 December 2026.\n\nA prediction market currently puts the chance of yes at 38%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502345.332478,
+ "out": {
+  "text": "{\"probability\":20,\"reason\":\"A clear 'bubble burst' (a major AI-stock crash) within a roughly seven-month window is historically uncommon, and the vague definition and the mid-December close suggest a shorter effective window. I'd put it below the market's 38%.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 318,
+  "cost": 0.0001751
+ }
+}

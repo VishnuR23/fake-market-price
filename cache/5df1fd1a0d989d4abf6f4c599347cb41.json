@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will something AI-related top the OpenAI swarm incidents by Thanksgiving?\nThe question closes on 25 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 304 | 11\n3 Nov | 44% | 276 | 19\n4 Nov | 31% | 353 | 17\n5 Nov | 31% | 376 | 10\n6 Nov | 31% | 468 | 18\n7 Nov | 36% | 370 | 8\n8 Nov | 36% | 537 | 13\n9 Nov | 36% | 581 | 10",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502412.962236,
+ "out": {
+  "text": "{\"probability\":14,\"reason\":\"Only about two and a half weeks remain, and surpassing a headline-grabbing incident is a high bar that is unlikely to be met in so short a window. The thin market's 36% suggests some ambiguity about what counts, and I don't know the details of the incidents, so I shade below the market but not to near zero.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 313,
+  "out_tok": 255,
+  "cost": 0.003176
+ }
+}

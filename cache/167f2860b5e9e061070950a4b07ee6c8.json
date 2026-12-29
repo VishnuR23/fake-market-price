@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502346.794921,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"Klingbeil became SPD co-chair in 2025 and holds major government posts, and I know of no concrete signal that he plans to step down within the short window. The base rate for a party leader resigning in any given ~5-week span is low.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 139,
+  "out_tok": 211,
+  "cost": 0.0001194
+ }
+}

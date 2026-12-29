@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?\nThe question closes on 4 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 36% | 292 | 19\n24 Nov | 34% | 229 | 17\n25 Nov | 34% | 535 | 13\n26 Nov | 34% | 380 | 15\n27 Nov | 34% | 312 | 19\n28 Nov | 34% | 269 | 17\n29 Nov | 34% | 436 | 16\n30 Nov | 59% | 28 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502426.076307,
+ "out": {
+  "text": "{\"probability\":7,\"reason\":\"Anthropic has not historically published perplexity scores for Claude models, and I know of no announced plan to do so in the month left. The jump to 59% rests on one small trade, though the earlier steady 34% suggests there may be context I don't know about, so I allow some chance.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 316,
+  "out_tok": 456,
+  "cost": 0.005192
+ }
+}

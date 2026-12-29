@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Isar Aerospace's Spectrum rocket reach orbit on its third flight by December 10, 2026?\nThe question closes on 10 December 2026.\n\nA prediction market currently puts the chance of yes at 54%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502257.114054,
+ "out": {
+  "text": "{\"probability\":48,\"reason\":\"Reaching orbit on an early flight of a new launcher is a substantial technical hurdle, and the short time remaining adds schedule risk. The market’s 54% suggests meaningful evidence of progress, but I’d discount it somewhat for the combined timing and execution risks.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 426,
+  "cost": 0.00022480000000000002
+ }
+}

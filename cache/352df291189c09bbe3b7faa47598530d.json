@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Chuck Schumer announce he’s not running for reelection before EOY 2027?\nThe question closes on 8 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 32% | 543 | 14\n3 Nov | 32% | 457 | 17\n4 Nov | 32% | 375 | 16\n5 Nov | 32% | 513 | 9\n6 Nov | 32% | 523 | 20\n7 Nov | 32% | 344 | 19\n8 Nov | 32% | 483 | 12\n9 Nov | 57% | 37 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502253.965357,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"Schumer would be in his mid- to late 70s and facing a 2028 reelection campaign, making retirement a meaningful possibility. The market’s jump to 57% came on just 37 points from one trader, so I give it little weight against the steadier 32% history.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 260,
+  "out_tok": 268,
+  "cost": 0.00016
+ }
+}

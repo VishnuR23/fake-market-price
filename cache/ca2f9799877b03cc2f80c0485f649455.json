@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: \"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 43% | 303 | 14\n3 Nov | 47% | 421 | 10\n4 Nov | 50% | 418 | 13\n5 Nov | 56% | 224 | 8\n6 Nov | 62% | 335 | 15\n7 Nov | 63% | 517 | 10\n8 Nov | 61% | 353 | 16\n9 Nov | 93% | 37 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502233.324252,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"Endgame's $357M domestic opening is a very high bar, and the question closes only about four days after Doomsday's 18 December release. The 93% market price rests on one trader and 37 points, so I give it little weight.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 358,
+  "out_tok": 523,
+  "cost": 0.0002973
+ }
+}

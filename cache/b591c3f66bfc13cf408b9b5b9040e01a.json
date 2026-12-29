@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Julie Anne Genter win Wellington Bays in 2026?\nThe question closes on 24 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502457.541806,
+ "out": {
+  "text": "{\"probability\":65,\"reason\":\"Julie Anne Genter has strong local recognition and a record of winning in the area, which gives her a solid chance in the new Wellington Bays electorate. Boundary changes and the strength of Labour and other candidates make the outcome uncertain.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 362,
+  "cost": 0.0001906
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Ulf Kristersson form a government as a result of the 2026 Elections?\nThe question closes on 30 November 2026.\n\nA prediction market currently puts the chance of yes at 50%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502419.0031612,
+ "out": {
+  "text": "{\"probability\":50,\"reason\":\"I have no reliable information on the election result or the government talks since, so I'm relying mainly on the market price. Government formation may still be unsettled, which keeps both outcomes plausible.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 365,
+  "cost": 0.00398
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will the Philippine Senate acquit Vice President Sara Duterte in her impeachment trial?\nThe question closes on 17 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502428.0538082,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"As far as I know, a final verdict is unlikely before 17 December, since the trial was expected to run long and I have no confirmed schedule for an earlier vote. I also lack up-to-date information, and even if a vote came in time, the outcome would depend on whether conviction could reach the two-thirds threshold.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 617,
+  "cost": 0.00647
+ }
+}

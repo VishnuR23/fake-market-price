@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?\nThe question closes on 18 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502489.698275,
+ "out": {
+  "text": "{\"probability\":60,\"reason\":\"Configuration or installation errors are more common explanations for network outages than defective router hardware. But an official FAA/DOT attribution within five weeks is uncertain, especially if the investigation is still underway.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 223,
+  "cost": 0.0001226
+ }
+}

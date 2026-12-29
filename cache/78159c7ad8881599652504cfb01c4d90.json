@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic have the best public model when they IPO?\nThe question closes on 22 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 59% | 292 | 14\n3 Nov | 59% | 478 | 16\n4 Nov | 59% | 267 | 18\n5 Nov | 59% | 200 | 10\n6 Nov | 59% | 255 | 13\n7 Nov | 59% | 594 | 11\n8 Nov | 59% | 286 | 14\n9 Nov | 34% | 4,609 | 110",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502386.102252,
+ "out": {
+  "text": "{\"probability\":33,\"reason\":\"The drop from 59% to 34% came on far heavier trading (110 traders, 4,609 points), which suggests real news such as a competitor release, so I weight it well above the earlier thin price. What counts as the \\\"best\\\" model and when the IPO happens remain uncertain.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 347,
+  "out_tok": 272,
+  "cost": 0.003414
+ }
+}

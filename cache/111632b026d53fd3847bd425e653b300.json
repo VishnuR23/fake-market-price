@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 44% | 592 | 18\n3 Nov | 44% | 307 | 15\n4 Nov | 44% | 462 | 13\n5 Nov | 44% | 528 | 15\n6 Nov | 44% | 419 | 15\n7 Nov | 44% | 315 | 14\n8 Nov | 44% | 394 | 10\n9 Nov | 19% | 21 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502232.248117,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"Coca-Cola's recent holiday ads have leaned heavily on AI production, so a yes is plausible. The 19% price rests on a single trader and 21 points, so I weight the longer-running ~44% level more heavily, while the resolution wording stays uncertain.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 357,
+  "out_tok": 351,
+  "cost": 0.00021119999999999998
+ }
+}

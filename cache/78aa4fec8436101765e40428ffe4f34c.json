@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will a Millennium Prize Problem be solved in December 2026?\nThe question closes on 20 December 2026.\n\nA prediction market currently puts the chance of yes at 59%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502450.394798,
+ "out": {
+  "text": "{\"probability\":15,\"reason\":\"A genuine solution to one of the remaining Millennium Prize Problems is extraordinarily rare, and the window is only 20 days. The 59% market price suggests possible information I can’t verify, but without a concrete indication of an imminent announcement I’d put the odds much lower.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 109,
+  "out_tok": 289,
+  "cost": 0.0001554
+ }
+}

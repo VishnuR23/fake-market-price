@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: AI bubble burst by June 30, 2027? [Polymarket]\nThe question closes on 17 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 18% | 345 | 20\n24 Nov | 42% | 326 | 9\n25 Nov | 52% | 403 | 19\n26 Nov | 36% | 344 | 16\n27 Nov | 36% | 441 | 17\n28 Nov | 40% | 541 | 8\n29 Nov | 36% | 295 | 15\n30 Nov | 63% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502346.4150789,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"The latest 63% print rests on one trader and 32 points, so it is unreliable. The more-traded days before it clustered around 36-40%, and a vague 'bubble burst' definition with a question-close date before the resolution window makes a major crash by mid-2027 less likely than the market's thin spike implies.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 350,
+  "out_tok": 360,
+  "cost": 0.000215
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.\n\nA prediction market currently puts the chance of yes at 13%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502414.871066,
+ "out": {
+  "text": "{\"probability\":9,\"reason\":\"A disruptive winter storm on one specific day is uncommon even in the UK's stormy season, and at 11 days out forecasts give little specific signal. The estimate is slightly below the market's 13%, allowing for some ambiguity in how 'winter storm' would be judged.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 158,
+  "out_tok": 200,
+  "cost": 0.002316
+ }
+}

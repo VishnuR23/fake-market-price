@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502348.707458,
+ "out": {
+  "text": "{\"probability\":7,\"reason\":\"I'm not aware of any announced Anthropic frontier-release pause, and the window is short (the question closes 22 December, with a 6 January 2027 deadline). A new Opus or 'Fable' model becoming generally available in that span seems unlikely absent a specific announced launch.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 158,
+  "out_tok": 273,
+  "cost": 0.00015230000000000002
+ }
+}

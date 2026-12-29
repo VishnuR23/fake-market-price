@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Next White House Press Secretary announced before end of 2026?\nThe question closes on 5 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 80% | 518 | 16\n17 Nov | 80% | 261 | 14\n18 Nov | 61% | 446 | 20\n19 Nov | 63% | 283 | 10\n20 Nov | 63% | 265 | 11\n21 Nov | 66% | 468 | 8\n22 Nov | 59% | 482 | 13\n23 Nov | 33% | 5,102 | 75",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502456.0775099,
+ "out": {
+  "text": "{\"probability\":33,\"reason\":\"The sharp drop to 33% on unusually high trading volume suggests new information weighs against an announcement. With only about five weeks left in the year, the remaining chance is limited.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 221,
+  "out_tok": 273,
+  "cost": 0.0001586
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Joe Biden Speak at a Rally for a Senate or House candidate in Oct or Nov 2026?\nThe question closes on 22 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502439.180467,
+ "out": {
+  "text": "{\"probability\":2,\"reason\":\"Election Day has passed and I know of no Biden rally for a Senate or House candidate, which was unlikely given his health and candidates' reluctance to campaign with him. My information on late October events may be incomplete, and a post-election runoff appearance before the close is very improbable.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 355,
+  "cost": 0.00386
+ }
+}

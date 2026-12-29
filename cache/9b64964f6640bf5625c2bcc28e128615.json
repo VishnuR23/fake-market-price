@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will any AI model outscore Claude Fable 5.2 on the Artificial Analysis Intelligence Index on November 30, 2026?\nThe question closes on 30 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502487.791703,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"A two-week window is short, but AI model releases and leaderboard updates are frequent. If Claude Fable 5.2 is near the top rather than far ahead, another model could plausibly outscore it by November 30.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 251,
+  "cost": 0.00013659999999999999
+ }
+}

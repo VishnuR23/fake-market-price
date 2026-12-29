@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Ulf Kristersson form a government as a result of the 2026 Elections?\nThe question closes on 30 November 2026.\n\nA prediction market currently puts the chance of yes at 50%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502359.172993,
+ "out": {
+  "text": "{\"probability\":45,\"reason\":\"The election was held in September 2026, and I don't know the result. Pre-election polls leaned toward the opposition bloc, and the question also depends on formation finishing by 30 November. The market's 50% is the main anchor, adjusted slightly down for those factors.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 424,
+  "cost": 0.0002285
+ }
+}

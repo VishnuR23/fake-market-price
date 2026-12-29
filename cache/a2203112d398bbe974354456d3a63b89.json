@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic have the best public model when they IPO?\nThe question closes on 22 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 59% | 292 | 14\n3 Nov | 59% | 478 | 16\n4 Nov | 59% | 267 | 18\n5 Nov | 59% | 200 | 10\n6 Nov | 59% | 255 | 13\n7 Nov | 59% | 594 | 11\n8 Nov | 59% | 286 | 14\n9 Nov | 84% | 31 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502451.9195452,
+ "out": {
+  "text": "{\"probability\":50,\"reason\":\"Anthropic is a plausible contender, but the leading public model could come from OpenAI, Google, or another lab by the time Anthropic goes public. The latest 84% market price is based on only 31 points and one trader, so I would not give it much weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 218,
+  "out_tok": 254,
+  "cost": 0.0001488
+ }
+}

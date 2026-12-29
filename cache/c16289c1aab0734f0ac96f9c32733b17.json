@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?\nThe question closes on 18 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 41% | 309 | 11\n24 Nov | 41% | 391 | 11\n25 Nov | 41% | 295 | 20\n26 Nov | 41% | 329 | 12\n27 Nov | 41% | 345 | 16\n28 Nov | 41% | 281 | 18\n29 Nov | 41% | 225 | 12\n30 Nov | 16% | 35 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502370.115747,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"The price fell from a steady 41% to 16% on 30 Nov, but that move rests on a single trader and only 35 points, so it's a weak signal. Without the underlying reporting, I lean toward the earlier, better-traded consensus being somewhat too high for a specific attribution by a set deadline.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 330,
+  "out_tok": 312,
+  "cost": 0.000189
+ }
+}

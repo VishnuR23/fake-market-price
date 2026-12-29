@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Next White House Press Secretary announced before end of 2026?\nThe question closes on 5 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 80% | 518 | 16\n17 Nov | 80% | 261 | 14\n18 Nov | 61% | 446 | 20\n19 Nov | 63% | 283 | 10\n20 Nov | 63% | 265 | 11\n21 Nov | 66% | 468 | 8\n22 Nov | 59% | 482 | 13\n23 Nov | 83% | 33 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502392.097496,
+ "out": {
+  "text": "{\"probability\":66,\"reason\":\"The market has mostly traded around 60–66% recently, and the latest jump to 83% rests on one trader and very little volume, so I discount it. I have no independent information on the succession, and Trump's timing on personnel announcements is unpredictable.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 303,
+  "out_tok": 429,
+  "cost": 0.004896
+ }
+}

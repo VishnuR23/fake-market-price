@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: Will a Millennium Prize Problem be solved in December 2026?\nThe question closes on 20 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 39% | 516 | 13\n24 Nov | 42% | 365 | 20\n25 Nov | 36% | 236 | 16\n26 Nov | 36% | 219 | 17\n27 Nov | 36% | 542 | 8\n28 Nov | 30% | 410 | 8\n29 Nov | 30% | 362 | 16\n30 Nov | 9% | 28 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502504.795402,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"Validated solutions to Millennium Prize Problems are extremely rare, so the one-month base rate is low. The market’s drop to 9% reflects only one trader, though the earlier 30% price may indicate information not provided here.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 254,
+  "out_tok": 131,
+  "cost": 0.000909
+ }
+}

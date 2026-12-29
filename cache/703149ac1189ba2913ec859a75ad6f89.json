@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will Ulrich Siegmund become the Prime Minister of Saxony-Anhalt by the end of the year (2026)?\nThe question closes on 11 December 2026.\n\nA prediction market currently puts the chance of yes at 89%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502262.121356,
+ "out": {
+  "text": "{\"probability\":87,\"reason\":\"The market’s 89% estimate suggests Siegmund is strongly favored, though coalition formation and the timing of a parliamentary vote remain uncertain.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 121,
+  "out_tok": 98,
+  "cost": 0.000611
+ }
+}

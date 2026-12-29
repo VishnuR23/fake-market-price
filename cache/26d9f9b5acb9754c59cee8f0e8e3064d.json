@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic IPO by Nov 20?\nThe question closes on 19 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502447.140278,
+ "out": {
+  "text": "{\"probability\":1,\"reason\":\"An IPO within the next 11 days would require substantial preparation and public filings, with no indication in the question that one is imminent. It is very unlikely.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 92,
+  "out_tok": 109,
+  "cost": 6.37e-05
+ }
+}

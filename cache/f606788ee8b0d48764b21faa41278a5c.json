@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?\nThe question closes on 4 December 2026.\n\nA prediction market currently puts the chance of yes at 34%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502360.879262,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"Anthropic has not historically published perplexity scores for its frontier models, and the window closes in only four days. The 34% market price suggests some specific context I can't verify, so I keep a modest probability.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 170,
+  "out_tok": 249,
+  "cost": 0.0001415
+ }
+}

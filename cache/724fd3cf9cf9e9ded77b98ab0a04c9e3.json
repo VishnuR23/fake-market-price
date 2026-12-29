@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic's market cap on the day of their IPO be above 2 trillion?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 10%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502443.4354718,
+ "out": {
+  "text": "{\"probability\":9,\"reason\":\"I have no confirmed pricing details, so I lean on the market's 10%, which fits an expected valuation well below $2 trillion that would need a large first-day jump to cross it. A delay past the question's window or a soft debut would also count against yes.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 166,
+  "out_tok": 321,
+  "cost": 0.003542
+ }
+}

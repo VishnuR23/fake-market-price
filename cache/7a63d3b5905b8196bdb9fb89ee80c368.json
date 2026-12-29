@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?\nThe question closes on 10 December 2026.\n\nA prediction market currently puts the chance of yes at 21%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502532.1737149,
+ "out": {
+  "text": "{\"probability\":20,\"reason\":\"The market’s 21% estimate is a useful baseline. The short time until the question closes leaves limited opportunity for a qualifying result.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 136,
+  "out_tok": 83,
+  "cost": 0.000551
+ }
+}

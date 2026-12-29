@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Alibaba publish open weights for a Qwen 4 model on Hugging Face by November 25, 2026?\nThe question closes on 25 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 83% | 520 | 18\n3 Nov | 83% | 259 | 9\n4 Nov | 83% | 514 | 12\n5 Nov | 83% | 550 | 16\n6 Nov | 61% | 224 | 20\n7 Nov | 61% | 435 | 12\n8 Nov | 61% | 388 | 9\n9 Nov | 36% | 5,423 | 62",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502395.4628549,
+ "out": {
+  "text": "{\"probability\":14,\"reason\":\"The sharp, high-volume market drop to 36% suggests new information against a timely open-weight Qwen 4 release, and Alibaba has often released flagship models as hosted-only before or instead of open weights. With only 16 days left I put it below the market, though Qwen can ship with little notice, and I have no confirmed news on Qwen 4's schedule.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 324,
+  "out_tok": 399,
+  "cost": 0.004638
+ }
+}

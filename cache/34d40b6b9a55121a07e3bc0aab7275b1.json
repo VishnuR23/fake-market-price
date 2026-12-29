@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?\nThe question closes on 4 December 2026.\n\nA prediction market currently puts the chance of yes at 59%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502533.556431,
+ "out": {
+  "text": "{\"probability\":59,\"reason\":\"The market’s 59% estimate is the best available reference. With only a few days until the question closes, an announcement could move the odds substantially.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 119,
+  "out_tok": 97,
+  "cost": 0.000604
+ }
+}

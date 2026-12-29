@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 37% | 419 | 19\n3 Nov | 37% | 449 | 16\n4 Nov | 28% | 258 | 20\n5 Nov | 32% | 202 | 20\n6 Nov | 32% | 347 | 9\n7 Nov | 32% | 216 | 8\n8 Nov | 29% | 515 | 16\n9 Nov | 17% | 5,229 | 61",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502378.910192,
+ "out": {
+  "text": "{\"probability\":2,\"reason\":\"GTA 6 launches 19 November only on PS5 and Xbox Series X|S, so someone would first need to dump and decrypt the executable and then decompile a huge C++ codebase within weeks. The market's recent drop to 17% points the same way, and the remaining risk is mainly a very loose resolution standard or an unexpected leak.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 304,
+  "out_tok": 309,
+  "cost": 0.003698
+ }
+}

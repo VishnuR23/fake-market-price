@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?\nThe question closes on 4 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 36% | 292 | 19\n24 Nov | 34% | 229 | 17\n25 Nov | 34% | 535 | 13\n26 Nov | 34% | 380 | 15\n27 Nov | 34% | 312 | 19\n28 Nov | 34% | 269 | 17\n29 Nov | 34% | 436 | 16\n30 Nov | 59% | 28 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502362.176215,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"Anthropic rarely publishes perplexity scores for frontier models, and the window closes in just four days. The 59% jump on 30 Nov rests on 28 points from one trader, so I discount it and rely on the more-established 34% level, which itself looks high given the base rate.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 359,
+  "out_tok": 342,
+  "cost": 0.00020690000000000001
+ }
+}

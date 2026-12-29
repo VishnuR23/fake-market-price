@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 53% | 471 | 16\n3 Nov | 53% | 361 | 18\n4 Nov | 53% | 503 | 12\n5 Nov | 53% | 357 | 15\n6 Nov | 53% | 594 | 11\n7 Nov | 53% | 461 | 19\n8 Nov | 53% | 363 | 15\n9 Nov | 78% | 24 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502524.5366452,
+ "out": {
+  "text": "{\"probability\":53,\"reason\":\"The market was consistently at 53% before the latest move. The jump to 78% involved only one trader and 24 points, so it provides little evidence of a meaningful change.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 258,
+  "out_tok": 88,
+  "cost": 0.000698
+ }
+}

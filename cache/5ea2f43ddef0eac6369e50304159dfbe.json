@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: AI bubble burst by June 30, 2027? [Polymarket]\nThe question closes on 17 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 18% | 345 | 20\n24 Nov | 42% | 326 | 9\n25 Nov | 52% | 403 | 19\n26 Nov | 36% | 344 | 16\n27 Nov | 36% | 441 | 17\n28 Nov | 40% | 541 | 8\n29 Nov | 36% | 295 | 15\n30 Nov | 63% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502515.730489,
+ "out": {
+  "text": "{\"probability\":37,\"reason\":\"The 63% price reflects only one trader and little volume, so earlier prices around 36–40% are more informative. The estimate is uncertain because the criteria for a bubble bursting are unspecified, and the stated closing date precedes June 2027.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 258,
+  "out_tok": 120,
+  "cost": 0.000858
+ }
+}

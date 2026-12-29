@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Next James Bond is Callum Turner or Aaron Taylor-Johnson?\nThe question closes on 16 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 25% | 396 | 19\n3 Nov | 69% | 332 | 15\n4 Nov | 57% | 441 | 20\n5 Nov | 57% | 261 | 15\n6 Nov | 57% | 525 | 14\n7 Nov | 57% | 312 | 14\n8 Nov | 57% | 590 | 9\n9 Nov | 66% | 5,670 | 106",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502475.253054,
+ "out": {
+  "text": "{\"probability\":60,\"reason\":\"Either actor is a plausible contender, but Bond casting remains uncertain and could go to someone else. The market’s 66% price has meaningful recent trading behind it, so I’d stay fairly close while discounting it slightly.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 257,
+  "out_tok": 273,
+  "cost": 0.00016219999999999999
+ }
+}

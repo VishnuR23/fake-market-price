@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.\n\nA prediction market currently puts the chance of yes at 67%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502379.603848,
+ "out": {
+  "text": "{\"probability\":27,\"reason\":\"A meaningful decompilation of a huge console game within a month of its 19 November release is practically impossible. A loose standard, such as the game being dumped and its files or executable partly reverse-engineered, is plausible, and the market price suggests the resolution criteria may be lenient.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 536,
+  "cost": 0.005672
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Trump have a veto overridden before leaving office?\nThe question closes on 17 December 2026.\n\nA prediction market currently puts the chance of yes at 20%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502468.5689769,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"A veto override is rare, but it becomes plausible if Congress is divided or a bipartisan bill draws a veto. Trump had one override in his first term, on the defense authorization bill.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 296,
+  "cost": 0.0001586
+ }
+}

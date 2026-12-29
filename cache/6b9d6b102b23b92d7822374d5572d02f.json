@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nA prediction market currently puts the chance of yes at 69%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502241.818196,
+ "out": {
+  "text": "{\"probability\":64,\"reason\":\"Coca-Cola used generative AI for its holiday ads in both 2024 and 2025 and defended the choice despite backlash, so continuing or reusing that approach is likely. It could still shift to live action or a hybrid that doesn't count as substantially AI-generated, and I have no confirmed information about the 2026 ad.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 168,
+  "out_tok": 384,
+  "cost": 0.004176
+ }
+}

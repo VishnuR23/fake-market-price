@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Joe Biden Speak at a Rally for a Senate or House candidate in Oct or Nov 2026?\nThe question closes on 22 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 32% | 523 | 19\n3 Nov | 32% | 321 | 20\n4 Nov | 32% | 410 | 8\n5 Nov | 32% | 452 | 15\n6 Nov | 32% | 495 | 12\n7 Nov | 31% | 223 | 11\n8 Nov | 31% | 582 | 12\n9 Nov | 56% | 28 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502372.84381,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"Biden's ongoing cancer treatment and low public profile make rally appearances for midterm candidates less likely, and the late jump to 56% rests on one trader's thin volume. The earlier stable ~31% pricing is a more reliable signal.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 322,
+  "out_tok": 448,
+  "cost": 0.0002562
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Julie Anne Genter win Wellington Bays in 2026?\nThe question closes on 24 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 71% | 425 | 15\n3 Nov | 71% | 329 | 8\n4 Nov | 71% | 206 | 10\n5 Nov | 71% | 337 | 15\n6 Nov | 71% | 316 | 10\n7 Nov | 10% | 556 | 9\n8 Nov | 49% | 583 | 15\n9 Nov | 78% | 4,309 | 92",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502342.9461918,
+ "out": {
+  "text": "{\"probability\":75,\"reason\":\"The price has recently risen to 78% on the highest volume and trader count in the series, suggesting a consensus after new information. The earlier swings (including a drop to 10%) show the market is volatile, and I can't verify the race independently, so I shade slightly below the market price.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 353,
+  "out_tok": 435,
+  "cost": 0.0002528
+ }
+}

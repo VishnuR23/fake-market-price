@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.\n\nA prediction market currently puts the chance of yes at 14%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502433.4270551,
+ "out": {
+  "text": "{\"probability\":15,\"reason\":\"I don't have reliable results for this election, and the benchmark for \\\"Republicans\\\" isn't specified. I'm therefore staying close to the market's 14%, which implies a 10-point overperformance was considered unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 167,
+  "out_tok": 369,
+  "cost": 0.004024
+ }
+}

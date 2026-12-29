@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 40% | 320 | 19\n10 Nov | 39% | 234 | 17\n11 Nov | 45% | 351 | 17\n12 Nov | 48% | 414 | 19\n13 Nov | 44% | 200 | 16\n14 Nov | 53% | 563 | 19\n15 Nov | 53% | 503 | 13\n16 Nov | 28% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502453.349028,
+ "out": {
+  "text": "{\"probability\":52,\"reason\":\"Recent Time Person of the Year selections have often been individuals, though group selections remain common. The 16 November price moved sharply on only one trader and very little volume, so I give it limited weight.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 221,
+  "out_tok": 253,
+  "cost": 0.0001486
+ }
+}

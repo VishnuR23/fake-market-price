@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will the OpenClaw GitHub repo (openclaw/openclaw) reach 400,000 stars by December 15, 2026?\nThe question closes on 15 December 2026.\n\nA prediction market currently puts the chance of yes at 6%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502477.6084201,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"Reaching 400,000 stars in just 22 days would require an unusually large surge, and the market’s 6% estimate suggests the repo is not yet close enough for that to be likely.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 127,
+  "out_tok": 300,
+  "cost": 0.0001627
+ }
+}

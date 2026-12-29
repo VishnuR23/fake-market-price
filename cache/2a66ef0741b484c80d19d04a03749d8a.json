@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n30 Nov | 76% | 424 | 19\n1 Dec | 76% | 370 | 13\n2 Dec | 71% | 345 | 12\n3 Dec | 71% | 293 | 11\n4 Dec | 71% | 553 | 11\n5 Dec | 46% | 432 | 10\n6 Dec | 46% | 374 | 14\n7 Dec | 21% | 24 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502360.934886,
+ "out": {
+  "text": "{\"probability\":15,\"reason\":\"The window is only about three days, so a new Epoch evaluation would need to beat 10.3% and be posted almost immediately. The market fell from 76% to 21% on thin volume, which points toward no.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 346,
+  "out_tok": 336,
+  "cost": 0.0002026
+ }
+}

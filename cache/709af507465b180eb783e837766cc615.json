@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Democrats win Maine and Alaska US Senate Election?\nThe question closes on 21 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502548.234745,
+ "out": {
+  "text": "{\"probability\":6,\"reason\":\"Maine is competitive, but Alaska is a difficult Senate race for Democrats. I don't have access to the 2026 election results.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 92,
+  "out_tok": 156,
+  "cost": 0.000872
+ }
+}

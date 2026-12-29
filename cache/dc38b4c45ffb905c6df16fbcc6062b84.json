@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will any AI model outscore Claude Fable 5.2 on the Artificial Analysis Intelligence Index on November 30, 2026?\nThe question closes on 30 November 2026.\n\nA prediction market currently puts the chance of yes at 65%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502435.020179,
+ "out": {
+  "text": "{\"probability\":65,\"reason\":\"I have no reliable information on the current Artificial Analysis standings or on releases due before 30 November, so I'm relying on the market price. Two weeks leaves real room for a new frontier model, or an index update, to put something above Claude Fable 5.2.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 184,
+  "out_tok": 361,
+  "cost": 0.003978
+ }
+}

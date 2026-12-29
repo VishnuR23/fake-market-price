@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?\nThe question closes on 19 December 2026.\n\nA prediction market currently puts the chance of yes at 31%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502516.8768,
+ "out": {
+  "text": "{\"probability\":31,\"reason\":\"The market’s 31% estimate is a useful baseline, and I have no independent data on the current count or rating pace to justify adjusting it.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 92,
+  "cost": 0.000578
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will GTA 6 be decompiled within a month of release\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 37% | 419 | 19\n3 Nov | 37% | 449 | 16\n4 Nov | 28% | 258 | 20\n5 Nov | 32% | 202 | 20\n6 Nov | 32% | 347 | 9\n7 Nov | 32% | 216 | 8\n8 Nov | 29% | 515 | 16\n9 Nov | 67% | 27 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502333.800313,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"GTA 6 is slated for console release on 19 November 2026, and console binaries are hard to decompile within a month. The 67% market price rests on a single trader and 27 points, so it carries little weight.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 302,
+  "out_tok": 367,
+  "cost": 0.0002137
+ }
+}

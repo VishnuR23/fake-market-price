@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: \"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?\nThe question closes on 22 December 2026.\n\nA prediction market currently puts the chance of yes at 93%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502259.099584,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"Avengers: Endgame’s roughly $1.2 billion worldwide opening is an exceptionally high benchmark. Doomsday has major franchise appeal, but surpassing it would require unusually strong global turnout.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 116,
+  "out_tok": 212,
+  "cost": 0.001176
+ }
+}

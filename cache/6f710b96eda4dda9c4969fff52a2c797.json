@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Trump have a veto overridden before leaving office?\nThe question closes on 17 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502468.679404,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"Veto overrides are rare because they require two-thirds support in both chambers, especially in a polarized Congress. The chance rises if the opposition gains control of a chamber, but an override still requires substantial bipartisan support.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 93,
+  "out_tok": 395,
+  "cost": 0.0002068
+ }
+}

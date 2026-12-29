@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will Ulrich Siegmund become the Prime Minister of Saxony-Anhalt by the end of the year (2026)?\nThe question closes on 11 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502238.426351,
+ "out": {
+  "text": "{\"probability\":20,\"reason\":\"Saxony-Anhalt's 2026 election likely gave the AfD (Siegmund's party) the largest share, but other parties have ruled out working with it, and a plurality-based election of the Minister-President is uncertain and may already have resolved or be stalled. I lack confirmed information on the outcome.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 159,
+  "out_tok": 887,
+  "cost": 0.0004594
+ }
+}

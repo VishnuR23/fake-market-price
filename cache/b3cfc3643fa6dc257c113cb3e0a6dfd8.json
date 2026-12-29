@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Trump's next press secretary be a woman with blonde hair? Can be dyed or natural\nThe question closes on 5 December 2026.\n\nA prediction market currently puts the chance of yes at 42%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502377.069833,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"Karoline Leavitt, a blonde woman, is the current press secretary, but the question hinges on a replacement being named by 5 December, which is uncertain. The market's 42% is a reasonable anchor, and I shade slightly lower because a named successor within this short window is far from assured.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 483,
+  "cost": 0.0002584
+ }
+}

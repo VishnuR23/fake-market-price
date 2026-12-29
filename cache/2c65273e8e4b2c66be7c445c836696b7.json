@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 23 November 2026.\nQuestion: Will Ulrich Siegmund become the Prime Minister of Saxony-Anhalt by the end of the year (2026)?\nThe question closes on 11 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 75% | 474 | 16\n17 Nov | 75% | 557 | 15\n18 Nov | 75% | 569 | 13\n19 Nov | 75% | 424 | 17\n20 Nov | 64% | 454 | 15\n21 Nov | 64% | 386 | 17\n22 Nov | 64% | 350 | 15\n23 Nov | 89% | 4,061 | 82",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502247.8992698,
+ "out": {
+  "text": "{\"probability\":89,\"reason\":\"Today's jump to 89% came on far heavier trading (4,061 points, 82 traders) than before, which suggests significant new information favouring Siegmund. I can't verify that news or the state of the Landtag vote, so I stay close to the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 371,
+  "out_tok": 504,
+  "cost": 0.005782
+ }
+}

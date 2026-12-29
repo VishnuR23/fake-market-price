@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Palestinian-led parties vote to establish or join Israel's next government?\nThe question closes on 11 December 2026.\n\nA prediction market currently puts the chance of yes at 46%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502345.3992372,
+ "out": {
+  "text": "{\"probability\":10,\"reason\":\"Israel's election is expected around October 2026, and coalition formation typically takes weeks to months, so a new government with Palestinian-led party support winning a confidence vote by 11 December is unlikely. The market's 46% looks high given that timeline.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 518,
+  "cost": 0.0002753
+ }
+}

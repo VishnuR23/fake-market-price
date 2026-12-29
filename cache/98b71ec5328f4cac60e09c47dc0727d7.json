@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will the OpenClaw GitHub repo (openclaw/openclaw) reach 400,000 stars by December 15, 2026?\nThe question closes on 15 December 2026.\n\nA prediction market currently puts the chance of yes at 56%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502530.560229,
+ "out": {
+  "text": "{\"probability\":56,\"reason\":\"The market estimate is a useful baseline. Without current star counts or growth data, there is little basis to adjust it.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 127,
+  "out_tok": 99,
+  "cost": 0.000622
+ }
+}

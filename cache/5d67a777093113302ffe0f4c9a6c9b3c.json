@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Parsol Shield sunscreen be sold in the USA through Amazon to consumers by the end of 2026?\nThe question closes on 4 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 65% | 330 | 10\n3 Nov | 65% | 520 | 8\n4 Nov | 65% | 218 | 19\n5 Nov | 65% | 468 | 12\n6 Nov | 65% | 211 | 17\n7 Nov | 65% | 364 | 18\n8 Nov | 65% | 545 | 19\n9 Nov | 40% | 38 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502485.118088,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"A new Amazon listing is feasible on this timeline, but U.S. sunscreen regulations and the recent low-volume market drop add uncertainty. I’d put the chance below the earlier 65% market price, but not treat the single-trader move as strong evidence.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 228,
+  "out_tok": 471,
+  "cost": 0.0002583
+ }
+}

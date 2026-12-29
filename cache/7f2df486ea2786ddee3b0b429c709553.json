@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 36% | 389 | 10\n3 Nov | 36% | 234 | 10\n4 Nov | 36% | 240 | 16\n5 Nov | 36% | 561 | 18\n6 Nov | 36% | 437 | 13\n7 Nov | 36% | 510 | 19\n8 Nov | 36% | 371 | 14\n9 Nov | 11% | 5,239 | 108",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502516.874704,
+ "out": {
+  "text": "{\"probability\":13,\"reason\":\"The drop to 11% came with much higher trading volume and participation, making it a meaningful signal. Without knowing what prompted the move, I would allow some uncertainty around the market price.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 259,
+  "out_tok": 94,
+  "cost": 0.000729
+ }
+}

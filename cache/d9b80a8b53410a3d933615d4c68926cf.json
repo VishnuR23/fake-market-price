@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?\nThe question closes on 18 December 2026.\n\nA prediction market currently puts the chance of yes at 66%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502436.043395,
+ "out": {
+  "text": "{\"probability\":64,\"reason\":\"I have no independent information about the Nov 13 incident, so I lean on the market's 66%. I shade it slightly down because an official cause may not be announced or clearly stated before the Dec 18 close.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 184,
+  "out_tok": 277,
+  "cost": 0.003138
+ }
+}

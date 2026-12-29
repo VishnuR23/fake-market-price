@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will something AI-related top the OpenAI swarm incidents by Thanksgiving?\nThe question closes on 25 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502525.353708,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"A major AI-related incident could draw more attention before November 25, but the timeframe is short and the comparison is ambiguous without a defined measure of what counts as topping the OpenAI swarm incidents.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 109,
+  "cost": 0.000641
+ }
+}

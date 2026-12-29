@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will Ulrich Siegmund become the Prime Minister of Saxony-Anhalt by the end of the year (2026)?\nThe question closes on 11 December 2026.\n\nA prediction market currently puts the chance of yes at 89%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502245.9453309,
+ "out": {
+  "text": "{\"probability\":90,\"reason\":\"I don't have confirmed information on the post-election developments, so I lean heavily on the market price of 89%. That price suggests Siegmund has a clear path to election in the Landtag before year-end, with some residual risk from delay, defections or legal and procedural obstacles.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 180,
+  "out_tok": 525,
+  "cost": 0.00561
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will SpaceX successfully catch the Super Heavy booster during Starship Flight 16?\nThe question closes on 22 December 2026.\n\nA prediction market currently puts the chance of yes at 59%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502453.8626912,
+ "out": {
+  "text": "{\"probability\":58,\"reason\":\"If Flight 16 launches by the deadline, a successful booster catch seems more likely than not given SpaceX’s growing experience. Schedule slips or a launch/vehicle issue remain substantial risks.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 230,
+  "cost": 0.0001262
+ }
+}

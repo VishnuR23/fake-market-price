@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will a Millennium Prize Problem be solved in December 2026?\nThe question closes on 20 December 2026.\n\nA prediction market currently puts the chance of yes at 34%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502335.7393868,
+ "out": {
+  "text": "{\"probability\":4,\"reason\":\"Only the Poincaré conjecture has been solved in the 25-year history of the prize, and the Clay Institute requires publication and a two-year waiting period before awarding it. A genuine resolution within a three-week window is very unlikely, so the 34% market price looks too high unless it counts unvetted claims.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 322,
+  "cost": 0.000177
+ }
+}

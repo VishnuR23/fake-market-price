@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 53% | 471 | 16\n3 Nov | 53% | 361 | 18\n4 Nov | 53% | 503 | 12\n5 Nov | 53% | 357 | 15\n6 Nov | 53% | 594 | 11\n7 Nov | 53% | 461 | 19\n8 Nov | 53% | 363 | 15\n9 Nov | 53% | 201 | 10",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502414.184384,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"Kaggle submissions should have closed in early November, and my latest knowledge showed competition scores on ARC-AGI-2 far below the 85% threshold, with ARC-AGI-3 even further from being solved. I allow some chance of a late surge or a changed 2026 award rule that I can't verify, and the flat, thinly traded 53% price looks uninformative.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 309,
+  "out_tok": 838,
+  "cost": 0.008998
+ }
+}

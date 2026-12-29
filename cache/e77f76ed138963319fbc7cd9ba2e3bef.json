@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Parsol Shield sunscreen be sold in the USA through Amazon to consumers by the end of 2026?\nThe question closes on 4 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502486.458142,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"Parsol Shield appears tied to a newer sunscreen ingredient, so U.S. regulatory clearance and product launch are key hurdles. With less than two months left in 2026, there may be too little time for a consumer product to reach Amazon if it is not already available.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 474,
+  "cost": 0.0002475
+ }
+}

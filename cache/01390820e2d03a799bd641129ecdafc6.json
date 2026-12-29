@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 37% | 324 | 10\n8 Dec | 42% | 343 | 13\n9 Dec | 43% | 275 | 20\n10 Dec | 43% | 215 | 12\n11 Dec | 43% | 455 | 9\n12 Dec | 57% | 514 | 19\n13 Dec | 53% | 558 | 19\n14 Dec | 27% | 25 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502405.9678771,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"A release would realistically need to land in the next week or so, since late December and early January launches are rare. The market's recent 43–57% suggests some chance, but the latest drop to 27% rests on a single thin trade, and I have no independent information on the pause's status.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 325,
+  "out_tok": 390,
+  "cost": 0.00455
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will a Millennium Prize Problem be solved in December 2026?\nThe question closes on 20 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502502.310409,
+ "out": {
+  "text": "{\"probability\":1,\"reason\":\"Millennium Prize Problems are exceptionally difficult, and a widely accepted solution emerging during the short window before 20 December is unlikely.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 94,
+  "cost": 0.000566
+ }
+}

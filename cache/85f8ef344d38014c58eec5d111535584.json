@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will the Philippine Senate acquit Vice President Sara Duterte in her impeachment trial?\nThe question closes on 17 December 2026.\n\nA prediction market currently puts the chance of yes at 79%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502363.558332,
+ "out": {
+  "text": "{\"probability\":66,\"reason\":\"Conviction requires two-thirds of the Senate, so acquittal is the likelier outcome if a verdict comes. The main risk is timing: I don't know whether a verdict is scheduled before 17 December, and the market's 79% may already price some of that in.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 171,
+  "out_tok": 418,
+  "cost": 0.0002261
+ }
+}

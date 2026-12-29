@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 37% | 324 | 10\n8 Dec | 42% | 343 | 13\n9 Dec | 43% | 275 | 20\n10 Dec | 43% | 215 | 12\n11 Dec | 43% | 455 | 9\n12 Dec | 57% | 514 | 19\n13 Dec | 53% | 558 | 19\n14 Dec | 27% | 6,742 | 113",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502406.4318368,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"The sharp drop to 27% on far heavier trading (113 traders) suggests new information against an early end, and it outweighs the thinly traded earlier prices. The holiday period also leaves few likely launch days before Jan 6, though I have no independent knowledge of the pause or its terms.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 370,
+  "out_tok": 337,
+  "cost": 0.00411
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?\nThe question closes on 19 December 2026.\n\nA prediction market currently puts the chance of yes at 6%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502402.658912,
+ "out": {
+  "text": "{\"probability\":6,\"reason\":\"I don't know the current AREDL count or its recent rate of additions, so I rely mainly on the market's 6%, which suggests the list is unlikely to pass 1,668 in the time left.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 153,
+  "cost": 0.001868
+ }
+}

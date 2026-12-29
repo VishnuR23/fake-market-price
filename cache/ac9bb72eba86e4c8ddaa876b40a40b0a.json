@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: \"Avengers: Doomsday\" breaks the record for the biggest opening weekend of all time?\nThe question closes on 22 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502238.378402,
+ "out": {
+  "text": "{\"probability\":0.7,\"reason\":\"The record is Avengers: Endgame's $357M domestic and about $1.2B global opening. Doomsday opens in mid-December, which historically caps openings well below that, and it shares its date with Dune: Part Three, so tracking near the record is very unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 148,
+  "out_tok": 218,
+  "cost": 0.002476
+ }
+}

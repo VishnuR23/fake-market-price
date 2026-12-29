@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 40% | 320 | 19\n10 Nov | 39% | 234 | 17\n11 Nov | 45% | 351 | 17\n12 Nov | 48% | 414 | 19\n13 Nov | 44% | 200 | 16\n14 Nov | 53% | 563 | 19\n15 Nov | 53% | 503 | 13\n16 Nov | 78% | 4,132 | 114",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502338.653434,
+ "out": {
+  "text": "{\"probability\":76,\"reason\":\"Single-person picks are the historical majority (roughly 70% of recent years), and the market jumped to 78% on heavy volume today, which suggests new information favouring a single honoree. The announcement timing near the 10 December close adds some uncertainty.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 306,
+  "out_tok": 441,
+  "cost": 0.0002511
+ }
+}

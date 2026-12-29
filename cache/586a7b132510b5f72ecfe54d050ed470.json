@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Will SpaceX successfully catch the Super Heavy booster during Starship Flight 16?\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 59% | 450 | 20\n17 Nov | 59% | 440 | 14\n18 Nov | 59% | 334 | 11\n19 Nov | 59% | 554 | 16\n20 Nov | 59% | 310 | 19\n21 Nov | 59% | 418 | 14\n22 Nov | 59% | 354 | 12\n23 Nov | 59% | 215 | 16",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502506.5760798,
+ "out": {
+  "text": "{\"probability\":59,\"reason\":\"The market has consistently priced a successful catch at 59%. Both the flight schedule and the catch attempt introduce uncertainty.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 222,
+  "out_tok": 70,
+  "cost": 0.000572
+ }
+}

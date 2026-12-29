@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic's market cap on the day of their IPO be above 2 trillion?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 60%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502550.858437,
+ "out": {
+  "text": "{\"probability\":15,\"reason\":\"A valuation above $2 trillion would require extraordinary growth and investor demand. The 60% market estimate may reflect information I lack, but the threshold remains exceptionally high.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 114,
+  "out_tok": 164,
+  "cost": 0.000934
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Ulf Kristersson form a government as a result of the 2026 Elections?\nThe question closes on 30 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 24% | 392 | 17\n3 Nov | 24% | 492 | 14\n4 Nov | 27% | 573 | 9\n5 Nov | 27% | 265 | 15\n6 Nov | 27% | 587 | 18\n7 Nov | 42% | 208 | 18\n8 Nov | 42% | 340 | 12\n9 Nov | 50% | 360 | 9",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502475.484947,
+ "out": {
+  "text": "{\"probability\":52,\"reason\":\"The market’s recent move to 50% suggests meaningful new information but leaves the outcome uncertain. Kristersson has a plausible path to another term, though Swedish coalition arithmetic could prevent it.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 225,
+  "out_tok": 211,
+  "cost": 0.000128
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Alibaba publish open weights for a Qwen 4 model on Hugging Face by November 25, 2026?\nThe question closes on 25 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502511.010122,
+ "out": {
+  "text": "{\"probability\":20,\"reason\":\"Alibaba has a strong history of releasing open-weight Qwen models, but the deadline is only 16 days away. I have no verified information about an imminent Qwen 4 release.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 120,
+  "cost": 0.000708
+ }
+}

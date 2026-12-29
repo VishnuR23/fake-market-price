@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Trump's next press secretary be a woman with blonde hair? Can be dyed or natural\nThe question closes on 5 December 2026.\n\nA prediction market currently puts the chance of yes at 42%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502444.580384,
+ "out": {
+  "text": "{\"probability\":42,\"reason\":\"I have no reliable information on who is being considered to succeed Leavitt or whether an announcement is imminent, so I rely mainly on the market price. Several plausible Trump-world candidates fit the blonde-woman description, but men and non-blonde women are also realistic, and there may be no appointment before the close.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 241,
+  "cost": 0.002748
+ }
+}

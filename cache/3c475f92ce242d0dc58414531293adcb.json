@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Parsol Shield sunscreen be sold in the USA through Amazon to consumers by the end of 2026?\nThe question closes on 4 December 2026.\n\nA prediction market currently puts the chance of yes at 40%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502429.5149639,
+ "out": {
+  "text": "{\"probability\":42,\"reason\":\"PARSOL Shield is dsm-firmenich's bemotrizinol, newly cleared for US sunscreens, and brands could move fast to sell on Amazon, but reformulating, testing and launching in the off-season by year-end is tight. I'm not aware of a confirmed Amazon launch, so I stay close to the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 176,
+  "out_tok": 476,
+  "cost": 0.005112
+ }
+}

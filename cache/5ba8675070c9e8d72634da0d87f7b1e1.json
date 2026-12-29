@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 37% | 324 | 10\n8 Dec | 42% | 343 | 13\n9 Dec | 43% | 275 | 20\n10 Dec | 43% | 215 | 12\n11 Dec | 43% | 455 | 9\n12 Dec | 57% | 514 | 19\n13 Dec | 53% | 558 | 19\n14 Dec | 77% | 25 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502349.656181,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"The 77% price on 14 Dec rests on one trader and 25 points, so it is unreliable. The earlier ~50% level was also high for a short window, and I have no confirmed sign of an imminent Opus or Fable general release, so I shade well below the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 368,
+  "out_tok": 336,
+  "cost": 0.00020480000000000002
+ }
+}

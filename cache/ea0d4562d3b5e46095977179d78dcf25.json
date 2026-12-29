@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Trump's next press secretary be a woman with blonde hair? Can be dyed or natural\nThe question closes on 5 December 2026.\n\nA prediction market currently puts the chance of yes at 42%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502496.9589682,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"Karoline Leavitt already holds the role, and there’s no strong reason to expect a change in the short period before December 5. If a successor is appointed, a blonde woman is plausible, but an appointment at all seems unlikely.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 114,
+  "out_tok": 236,
+  "cost": 0.0001294
+ }
+}

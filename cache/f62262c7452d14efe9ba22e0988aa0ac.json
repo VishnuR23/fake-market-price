@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 23 November 2026.\nQuestion: Will SpaceX successfully catch the Super Heavy booster during Starship Flight 16?\nThe question closes on 22 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n16 Nov | 59% | 450 | 20\n17 Nov | 59% | 440 | 14\n18 Nov | 59% | 334 | 11\n19 Nov | 59% | 554 | 16\n20 Nov | 59% | 310 | 19\n21 Nov | 59% | 418 | 14\n22 Nov | 59% | 354 | 12\n23 Nov | 84% | 7,372 | 96",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502390.947293,
+ "out": {
+  "text": "{\"probability\":83,\"reason\":\"The heavily traded jump to 84% (96 traders, 7,372 points) suggests real news, probably a confirmed catch attempt, and SpaceX has a strong record when it commits to a catch. I discount slightly for first-time V3 booster risk, a possible abort to an offshore splashdown, and the flight slipping past 22 December. I have no direct information on that news.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 360,
+  "out_tok": 497,
+  "cost": 0.00569
+ }
+}

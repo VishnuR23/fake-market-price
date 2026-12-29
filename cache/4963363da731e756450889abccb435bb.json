@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 23 November 2026.\nQuestion: Next White House Press Secretary announced before end of 2026?\nThe question closes on 5 December 2026.\n\nA prediction market currently puts the chance of yes at 33%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502340.729758,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"The question implies a possible press secretary departure, but the window is only about five weeks. The market's 33% price is a reasonable anchor, and I have no specific news suggesting an imminent announcement.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 344,
+  "cost": 0.00018769999999999998
+ }
+}

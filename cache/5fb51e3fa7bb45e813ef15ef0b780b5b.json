@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will Trump have a veto overridden before leaving office?\nThe question closes on 17 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 45% | 599 | 8\n10 Nov | 45% | 523 | 14\n11 Nov | 45% | 277 | 18\n12 Nov | 45% | 517 | 20\n13 Nov | 45% | 210 | 13\n14 Nov | 45% | 531 | 9\n15 Nov | 45% | 445 | 8\n16 Nov | 20% | 30 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502409.607877,
+ "out": {
+  "text": "{\"probability\":9,\"reason\":\"Overrides need two-thirds of both chambers and are rare, and Republicans have mostly stayed loyal, including on the failed override votes in January 2026. A Democratic House from 2027 could bring more vetoes, but an override would still need many Republican defections, and one before the 17 December close is very unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 302,
+  "out_tok": 455,
+  "cost": 0.005154
+ }
+}

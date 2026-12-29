@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Next James Bond is Callum Turner or Aaron Taylor-Johnson?\nThe question closes on 16 November 2026.\n\nA prediction market currently puts the chance of yes at 41%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502527.985224,
+ "out": {
+  "text": "{\"probability\":41,\"reason\":\"The market estimate is a useful baseline; I have no more recent evidence to justify moving away from it.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 80,
+  "cost": 0.00051
+ }
+}

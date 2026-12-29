@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will AREDL have over 1,668 ranked Extreme Demons by the end of 2026?\nThe question closes on 19 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 32% | 491 | 9\n24 Nov | 32% | 560 | 9\n25 Nov | 31% | 352 | 15\n26 Nov | 31% | 255 | 13\n27 Nov | 31% | 326 | 17\n28 Nov | 31% | 235 | 14\n29 Nov | 31% | 363 | 15\n30 Nov | 56% | 37 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502403.929256,
+ "out": {
+  "text": "{\"probability\":38,\"reason\":\"The market held steady near 31% for a week, and the jump to 56% came from a single trader with very little volume, so I discount it heavily. I don't have the current AREDL count, so I lean mostly on the market with a modest upward adjustment in case the latest trade reflects new information.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 315,
+  "out_tok": 273,
+  "cost": 0.00336
+ }
+}

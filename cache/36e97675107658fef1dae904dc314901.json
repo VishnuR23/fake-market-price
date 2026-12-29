@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Democrats win Maine and Alaska US Senate Election?\nThe question closes on 21 November 2026.\n\nA prediction market currently puts the chance of yes at 76%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502441.9070709,
+ "out": {
+  "text": "{\"probability\":78,\"reason\":\"I don't have the election results, so I rely mainly on the post-election market price of 76%. I nudge it up slightly because Alaska's late-counted ballots and ranked-choice tabulation have tended to help Democrats, though that depends on the current vote margins, which I don't know.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 158,
+  "out_tok": 403,
+  "cost": 0.004346
+ }
+}

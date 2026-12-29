@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will Anthropic's frontier-release pause end before Jan 6, 2027? (new Opus or Fable model generally available)\nThe question closes on 22 December 2026.\n\nA prediction market currently puts the chance of yes at 27%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502404.442946,
+ "out": {
+  "text": "{\"probability\":22,\"reason\":\"I have no independent information about the pause, so I lean on the market's 27%. I shade it down because the window is short and major model launches are uncommon over the late-December holidays.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 179,
+  "out_tok": 231,
+  "cost": 0.002668
+ }
+}

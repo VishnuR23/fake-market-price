@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502526.759112,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"Winter storms are possible in England in late December, but a storm occurring on Christmas Day is relatively unlikely. I do not have a current weather forecast, and the question does not define what counts as a winter storm.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 95,
+  "out_tok": 115,
+  "cost": 0.00067
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will the ARC-AGI grand prize be claimed by end of 2026?\nThe question closes on 7 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 53% | 471 | 16\n3 Nov | 53% | 361 | 18\n4 Nov | 53% | 503 | 12\n5 Nov | 53% | 357 | 15\n6 Nov | 53% | 594 | 11\n7 Nov | 53% | 461 | 19\n8 Nov | 53% | 363 | 15\n9 Nov | 28% | 24 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502354.0326421,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"The ARC Prize grand prize requires 85% on ARC-AGI-2 under strict Kaggle compute limits, and it has never been claimed. The 28% price rests on one trader and 24 points, so I give it little weight.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 352,
+  "out_tok": 336,
+  "cost": 0.00020319999999999998
+ }
+}

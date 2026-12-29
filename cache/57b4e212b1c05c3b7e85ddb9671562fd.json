@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 36% | 389 | 10\n3 Nov | 36% | 234 | 10\n4 Nov | 36% | 240 | 16\n5 Nov | 36% | 561 | 18\n6 Nov | 36% | 437 | 13\n7 Nov | 36% | 510 | 19\n8 Nov | 36% | 371 | 14\n9 Nov | 11% | 5,239 | 108",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502347.8361752,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"Stepping down as SPD co-leader within about five weeks is a low base-rate event. The market fell sharply to 11% on heavy volume on 9 November, which suggests the pressure eased or he publicly ruled it out.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 308,
+  "out_tok": 328,
+  "cost": 0.00019480000000000002
+ }
+}

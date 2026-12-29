@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.\n\nA prediction market currently puts the chance of yes at 61%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502347.52996,
+ "out": {
+  "text": "{\"probability\":45,\"reason\":\"No known trigger for a resignation is visible to me, and a short five-week window usually implies a low base rate. The 61% market price suggests some recent news I can't see, so I pull my estimate well below it but not to the base rate.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 353,
+  "cost": 0.0001925
+ }
+}

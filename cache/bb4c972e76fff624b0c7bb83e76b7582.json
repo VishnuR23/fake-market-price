@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Coca-Cola's 2026 Christmas Commercial Substantially AI Generated?\nThe question closes on 25 December 2026.\n\nA prediction market currently puts the chance of yes at 69%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502251.2390678,
+ "out": {
+  "text": "{\"probability\":72,\"reason\":\"Coca-Cola has already used generative AI prominently in recent holiday advertising, making another substantially AI-generated Christmas commercial plausible. The chance is not higher because public criticism or a shift in campaign strategy could lead it to use more conventional production.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 253,
+  "cost": 0.0001375
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 30 November 2026.\nQuestion: Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?\nThe question closes on 18 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n23 Nov | 41% | 309 | 11\n24 Nov | 41% | 391 | 11\n25 Nov | 41% | 295 | 20\n26 Nov | 41% | 329 | 12\n27 Nov | 41% | 345 | 16\n28 Nov | 41% | 281 | 18\n29 Nov | 41% | 225 | 12\n30 Nov | 66% | 35 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502370.578623,
+ "out": {
+  "text": "{\"probability\":38,\"reason\":\"The stable 41% price across many days with 11-20 traders is more reliable than the 66% jump, which rests on one trader and 35 points. Official investigations often take longer than a month to name a cause, which pulls the estimate down further.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 373,
+  "out_tok": 318,
+  "cost": 0.0001963
+ }
+}

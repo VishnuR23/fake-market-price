@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 7 December 2026.\nQuestion: Will any AI beat GPT-6.2 Astra's 10.3% (7 of 68) on Epoch AI's FrontierMath: Erdős benchmark by the end of 2026?\nThe question closes on 10 December 2026.\n\nA prediction market currently puts the chance of yes at 46%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502361.0590222,
+ "out": {
+  "text": "{\"probability\":30,\"reason\":\"The question closes 10 December, leaving only about three days for a new top score to appear and be benchmarked, which is a short window for a new state-of-the-art. The 46% market price suggests some expected release, so I shade below it rather than far below.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 200,
+  "out_tok": 378,
+  "cost": 0.000209
+ }
+}

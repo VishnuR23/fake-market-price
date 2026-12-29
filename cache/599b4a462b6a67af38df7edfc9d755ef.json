@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502487.953315,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"Collins has a strong history of outperforming other Republicans in Maine, but a 10-point gap is a high bar and depends on how “outperform” is measured. I’d put the chance below even without a clear result or benchmark specified.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 99,
+  "out_tok": 405,
+  "cost": 0.0002124
+ }
+}

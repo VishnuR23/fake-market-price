@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Joe Biden Speak at a Rally for a Senate or House candidate in Oct or Nov 2026?\nThe question closes on 22 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502372.186687,
+ "out": {
+  "text": "{\"probability\":14,\"reason\":\"Biden's reduced public schedule after his 2025 cancer diagnosis makes a campaign rally appearance in Oct or Nov 2026 unlikely. The midterms were on 3 November, so only the final weeks of October and a few days after the vote fall in the window.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 359,
+  "cost": 0.000195
+ }
+}

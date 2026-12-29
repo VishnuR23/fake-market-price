@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will an NVIDIA executive say \"bubble\" on NVIDIA's November 17 earnings call?\nThe question closes on 18 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n9 Nov | 31% | 377 | 11\n10 Nov | 31% | 492 | 16\n11 Nov | 31% | 348 | 12\n12 Nov | 20% | 318 | 20\n13 Nov | 33% | 432 | 13\n14 Nov | 33% | 260 | 14\n15 Nov | 30% | 475 | 20\n16 Nov | 9% | 5,685 | 109",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502351.62548,
+ "out": {
+  "text": "{\"probability\":10,\"reason\":\"Executives on NVIDIA's calls rarely use the word 'bubble'; analysts may raise it in Q&A, but executives usually deflect without saying it. The market's drop to 9% on heavy volume supports a low estimate.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 320,
+  "out_tok": 373,
+  "cost": 0.0002185
+ }
+}

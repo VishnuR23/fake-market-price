@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Palestinian-led parties vote to establish or join Israel's next government?\nThe question closes on 11 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 26% | 302 | 12\n3 Nov | 26% | 435 | 14\n4 Nov | 26% | 330 | 18\n5 Nov | 29% | 310 | 20\n6 Nov | 46% | 319 | 16\n7 Nov | 46% | 552 | 18\n8 Nov | 46% | 597 | 20\n9 Nov | 21% | 27 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502399.688554,
+ "out": {
+  "text": "{\"probability\":6,\"reason\":\"After the late-October election, coalition talks usually run into December or later, and Zionist opposition leaders have largely ruled out relying on Arab parties, especially the Joint List. The market jump to 46% rests on thin trading, and the latest 21% is a single trader; I don't have verified election results, which adds uncertainty.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 352,
+  "out_tok": 587,
+  "cost": 0.006574
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will Anthropic release its perplexity score for a variety of their frontier models by the end of 2026?\nThe question closes on 4 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502478.664782,
+ "out": {
+  "text": "{\"probability\":2,\"reason\":\"With only a few days left in 2026, there is no clear indication Anthropic plans to publish perplexity scores across multiple frontier models. Such scores are not typically part of its public model disclosures.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 145,
+  "cost": 8.31e-05
+ }
+}

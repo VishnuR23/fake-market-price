@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.\n\nA prediction market currently puts the chance of yes at 11%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502462.554146,
+ "out": {
+  "text": "{\"probability\":10,\"reason\":\"With only a few weeks left in the year, a resignation would likely require an acute party or government crisis. That is possible, but absent a clear trigger I’d put the chance near the market’s 11%.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 246,
+  "cost": 0.00013419999999999998
+ }
+}

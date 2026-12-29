@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Susan Collins (Maine) Outperform outperform Republicans by 10%?\nThe question closes on 3 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 40% | 232 | 10\n3 Nov | 40% | 200 | 8\n4 Nov | 39% | 280 | 10\n5 Nov | 39% | 428 | 13\n6 Nov | 39% | 395 | 15\n7 Nov | 39% | 589 | 8\n8 Nov | 39% | 294 | 19\n9 Nov | 14% | 22 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502369.4511318,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"The 14% price on 9 Nov rests on a single trader and only 22 points, so I weight the earlier ~39% stable pricing more. A 10-point outperformance of Republicans is a large margin, though Collins has historically run well ahead of the GOP ticket in Maine.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 356,
+  "out_tok": 605,
+  "cost": 0.00033810000000000003
+ }
+}

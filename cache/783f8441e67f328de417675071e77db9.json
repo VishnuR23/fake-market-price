@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Cambridge Dictionary's 2026 Word of the Year be AI-related?\nThe question closes on 19 November 2026.\n\nA prediction market currently puts the chance of yes at 69%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502371.643809,
+ "out": {
+  "text": "{\"probability\":60,\"reason\":\"Cambridge picked the AI-linked 'hallucinate' in 2023, but its later choices ('manifest', 'parasocial') were not AI-related, and the announcement may fall after the 19 November close. I'm anchoring near the market's 69% but shading down for that timing risk.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 167,
+  "out_tok": 447,
+  "cost": 0.00024019999999999998
+ }
+}

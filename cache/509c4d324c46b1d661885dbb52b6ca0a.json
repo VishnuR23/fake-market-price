@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 14 December 2026.\nQuestion: Will there be a Winter Storm in England on Christmas day?\nThe question closes on 25 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n7 Dec | 34% | 570 | 8\n8 Dec | 28% | 444 | 11\n9 Dec | 27% | 408 | 19\n10 Dec | 27% | 244 | 10\n11 Dec | 27% | 478 | 19\n12 Dec | 37% | 374 | 15\n13 Dec | 38% | 282 | 11\n14 Dec | 13% | 32 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502356.4768362,
+ "out": {
+  "text": "{\"probability\":18,\"reason\":\"Named winter storms hitting England on one specific day are fairly uncommon, and the 11-day lead time leaves forecasts unreliable. The latest 13% price rests on a single trader and only 32 points, so I weight the earlier, better-traded prices of roughly 27-38% less heavily and settle on a base-rate-leaning estimate.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 347,
+  "out_tok": 328,
+  "cost": 0.00019869999999999998
+ }
+}

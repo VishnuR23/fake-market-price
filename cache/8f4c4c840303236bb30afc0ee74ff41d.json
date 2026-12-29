@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will a Millennium Prize Problem be solved in December 2026?\nThe question closes on 20 December 2026.\n\nA prediction market currently puts the chance of yes at 59%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502384.1284852,
+ "out": {
+  "text": "{\"probability\":12,\"reason\":\"The base rate of a Millennium Prize Problem being credibly solved in any three-week window is close to zero, and Clay recognition takes years. The 59% market price suggests a pending claim or rumour, or unusual resolution criteria that I can't verify, so I raise the estimate but stay well below the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 633,
+  "cost": 0.00665
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Will Anthropic's market cap on the day of their IPO be above 2 trillion?\nThe question closes on 19 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 38% | 539 | 10\n3 Nov | 41% | 269 | 17\n4 Nov | 41% | 468 | 14\n5 Nov | 41% | 243 | 9\n6 Nov | 37% | 422 | 11\n7 Nov | 35% | 415 | 8\n8 Nov | 35% | 393 | 16\n9 Nov | 10% | 4,161 | 95",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502444.638737,
+ "out": {
+  "text": "{\"probability\":8,\"reason\":\"The sharp fall from 35% to 10% on much heavier volume and far more traders suggests new information, likely IPO terms pointing to a valuation well below $2 trillion. I can't verify that news, but reaching $2T would probably need a large first-day pop, so I estimate slightly below the market.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 357,
+  "out_tok": 305,
+  "cost": 0.003764
+ }
+}

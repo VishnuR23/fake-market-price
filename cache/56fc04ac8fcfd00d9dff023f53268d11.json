@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502451.847656,
+ "out": {
+  "text": "{\"probability\":70,\"reason\":\"TIME’s Person of the Year is usually a single individual, though it sometimes selects a group or broader concept. With the 2026 choice still unannounced, a single person seems more likely than not.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 98,
+  "out_tok": 204,
+  "cost": 0.0001118
+ }
+}

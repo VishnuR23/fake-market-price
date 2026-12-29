@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?\nThe question closes on 18 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502542.628371,
+ "out": {
+  "text": "{\"probability\":45,\"reason\":\"Configuration or installation error is plausible, but the FAA or DOT may not publicly assign a specific cause by December 18.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 95,
+  "cost": 0.000586
+ }
+}

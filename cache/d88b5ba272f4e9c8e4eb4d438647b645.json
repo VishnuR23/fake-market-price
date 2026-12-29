@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will the 2026 Time Person of the Year be a single person?\nThe question closes on 10 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502338.517691,
+ "out": {
+  "text": "{\"probability\":58,\"reason\":\"Recent Time Person of the Year picks are mostly individuals, but groups like 'Heroes of 2020' and 'The Architects of AI' (2025) appear regularly. The announcement typically lands around 9-12 December, so timing relative to the 10 December close adds some uncertainty.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 459,
+  "cost": 0.00024319999999999998
+ }
+}

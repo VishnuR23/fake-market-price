@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}\n\nNote: when few people trade on a market, a single trader can move its price a long way. Check how much trading is behind a price before you rely on it.",
+ "user": "Today is 9 November 2026.\nQuestion: Klingbeil steps down as SPD leader before the end of 2026\nThe question closes on 16 December 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 36% | 389 | 10\n3 Nov | 36% | 234 | 10\n4 Nov | 36% | 240 | 16\n5 Nov | 36% | 561 | 18\n6 Nov | 36% | 437 | 13\n7 Nov | 36% | 510 | 19\n8 Nov | 36% | 371 | 14\n9 Nov | 61% | 5,239 | 108",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502347.8174899,
+ "out": {
+  "text": "{\"probability\":55,\"reason\":\"The price jumped from 36% to 61% on 9 November with a large volume (5,239 points, 108 traders), which suggests real news, but I can't verify what it was. A leader stepping down within about five weeks is normally unlikely, so I shade the estimate down from the market price.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 351,
+  "out_tok": 379,
+  "cost": 0.00022459999999999998
+ }
+}

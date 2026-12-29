@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 16 November 2026.\nQuestion: Will any AI model outscore Claude Fable 5.2 on the Artificial Analysis Intelligence Index on November 30, 2026?\nThe question closes on 30 November 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502368.017557,
+ "out": {
+  "text": "{\"probability\":40,\"reason\":\"I don't have information on 'Claude Fable 5.2' or its current standing on the index. Frontier leaderboard leads change every month or two, so a two-week window gives a moderate chance of being overtaken, with some added uncertainty about how the question resolves.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 316,
+  "cost": 0.0001743
+ }
+}

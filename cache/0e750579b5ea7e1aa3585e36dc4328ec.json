@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: AI bubble burst by June 30, 2027? [Polymarket]\nThe question closes on 17 December 2026.\n\nA prediction market currently puts the chance of yes at 38%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502459.925728,
+ "out": {
+  "text": "{\"probability\":35,\"reason\":\"“Bubble burst” is subjective, and a dramatic collapse in AI-related valuations or sentiment within seven months is possible but not the most likely outcome. The market’s 38% estimate seems broadly plausible, though I’d put the chance slightly lower.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 113,
+  "out_tok": 149,
+  "cost": 8.58e-05
+ }
+}

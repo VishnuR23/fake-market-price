@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 30 November 2026.\nQuestion: Will the FAA/DOT blame installer or configuration error (not a faulty router) for the Nov 13 ground stop by Dec 18?\nThe question closes on 18 December 2026.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502435.167244,
+ "out": {
+  "text": "{\"probability\":5,\"reason\":\"I have no details on this event beyond the question, but agencies rarely publish a revised root cause within a few weeks, especially one shifting blame from hardware to installer or configuration error. With under three weeks left, a clear official statement of that kind is unlikely.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 207,
+  "cost": 0.002396
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Will Josh Shapiro get 60.00% or more of the vote in 2026 Pennsylvania Governor election?\nThe question closes on 19 November 2026.\n\nPrediction market for this question\nDay | Price (chance of yes) | Points traded | Traders\n2 Nov | 61% | 353 | 17\n3 Nov | 61% | 454 | 12\n4 Nov | 61% | 336 | 15\n5 Nov | 61% | 245 | 10\n6 Nov | 61% | 350 | 16\n7 Nov | 61% | 336 | 8\n8 Nov | 61% | 289 | 13\n9 Nov | 36% | 22 | 1",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502485.8444219,
+ "out": {
+  "text": "{\"probability\":32,\"reason\":\"Shapiro is favored to win, but reaching 60% would require a larger margin than his 2022 result in a politically competitive state. The sharp market drop after Election Day is additional evidence against that threshold, though it came on very little trading.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 229,
+  "out_tok": 368,
+  "cost": 0.00020690000000000001
+ }
+}

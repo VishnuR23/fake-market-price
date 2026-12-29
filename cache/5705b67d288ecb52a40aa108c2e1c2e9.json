@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You forecast yes-or-no questions. Give your own best estimate of the probability that the answer is yes.\nReply with one JSON object and nothing else:\n{\"probability\":a number from 0 to 100,\"reason\":\"one or two short sentences\"}",
+ "user": "Today is 9 November 2026.\nQuestion: Democrats win Maine and Alaska US Senate Election?\nThe question closes on 21 November 2026.\n\nA prediction market currently puts the chance of yes at 51%.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798502494.110372,
+ "out": {
+  "text": "{\"probability\":25,\"reason\":\"Maine is a plausible Democratic pickup, but Alaska is a tougher race for Democrats, making a sweep of both states considerably less likely than either win alone.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 349,
+  "cost": 0.000185
+ }
+}
